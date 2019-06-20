@@ -8,7 +8,7 @@ Una vez recopiladas las especificaciones/requerimientos que debe cumplir nuestro
 
 Una máquina de estados del tipo Moore se forma usando un estructura de grafo como la que mostramos en la siguiente figura:
 
-![FSM](./images/01/01.jpg)
-![FSM](./images/01/01_A.png)
+![FSM](./imagenes/01/01.jpg)
+![FSM](./imagenes/01/01_A.png)
 
 
