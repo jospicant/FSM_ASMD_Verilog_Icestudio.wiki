@@ -22,7 +22,7 @@ En estas imágenes podemos diferenciar las siguientes partes:
 
 A continuación, podemos ver un ejemplo de un diagrama de estado con el fin de aclarar más los conceptos explicados.
 
-![Diagrama de estado](./imagenes/01/2.jpg)
+![Diagrama de estado](./imagenes/01/02.jpg)
 
 En este ejemplo tendremos se han definido cuatro posibles estados (E0,E1,E2 y E3), partimos de un estado inicial E0 e iremos cambiando de un estado a otro en función del valor obtenido en las entradas (pulsadores).
 
