@@ -8,7 +8,13 @@ Una vez recopiladas las especificaciones/requerimientos que debe cumplir nuestro
 
 Una máquina de estados del tipo Moore se forma usando un estructura de grafo como la que mostramos en la siguiente figura:
 
-![FSM](./imagenes/01/01.jpg)
-![FSM](./imagenes/01/01_a.jpg)
+![Diagrama de estado](./imagenes/01/01.jpg)
+![Diagrama de estado](./imagenes/01/01_a.jpg)
+
+En estas imágenes podemos diferenciar las siguientes partes:
+
+1. Un **"círculo"** que representará el **estado** en el que nos encontramos en el diagrama, normalmente, se le dará un nombre al estado ( S1, estado1, subiendo, bajando ...) para identificarlo fácilmente con la operación que el sistema está realizando o el momento en el cual nuestro sistema se encuentra. Cuando lleguemos al momento de transformarlo en circuito electrónico o descripción HDL ( verilog en nuestro caso), le asignaremos una numeración. Dentro del círculo, a parte del nombre, podemos ver la **"salida"** que el sistema nos mostrará (qué señales de salida se activarán), en este tipo de diagrama (Moore), destacaremos que la salida será función, única y exclusivamente del estado en el que nos encontremos (independientemente del valor de las entradas recibidas ), esta es la característica a destacar de una "máquina de Moore".
+2. Alrededor del círculo, tendremos un conjunto de flechas que apuntan al propio círculo o salen en otra dirección (hacia otro **círculo/estado**), con estas flechas, se representará las transiciones/cambios de estado que pueda sufrir el sistema en función de la **entrada (señal/señales de entrada)** que estén presentes en ese momento. Sobre la flecha, se representa el valor que tienen las entradas en ese momento y con la flecha indicaremos hacia donde cambia/responde el estado cuando tenemos dichas entradas presentes.
+
 
 
