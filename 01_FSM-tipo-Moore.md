@@ -51,10 +51,10 @@ Podemos representar el comportamiento en la siguiente tabla de transiciones:
 | E3            |            1  0  | E2               |   1  0               |
 | E3            |            0  1  | E0               |   0  0               |
 
-*A=1         ( equivale a pulsar el pulsador A )*   
-*B=1         ( Equivale a pulsar el pulsador B )*  
-*Led1 = 1    ( Equivale a encender el diodo 1  )*   
-*Led2 = 1    ( Equivale a encender el diodo 2  )*   
+*A=1       ( equivale a pulsar el pulsador A )*   
+*B=1       ( Equivale a pulsar el pulsador B )*  
+*D1 = 1    ( Equivale a encender el Led1 )*   
+*D2 = 1    ( Equivale a encender el Led2 )*   
 
 Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la siguiente forma:
 
