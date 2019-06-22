@@ -56,7 +56,7 @@ B=1         ( Equivale a pulsar el pulsador B )
 Led1 = 1    ( Equivale a encender el diodo 1  )  
 Led2 = 1    ( Equivale a encender el diodo 2  )**  
 
-Esto se leería de izquierda a derecha y de arriba hacia abajo, seria de la siguiente forma:
+Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la siguiente forma:
 
 * Si estamos en el estado E0 y las entradas A B están a 0 0  el siguiente estado al que pasaríamos sería el estado E0 (nos mantenemos en el mismo estado) y el valor de las salidas Led1 Led2 serían 0 0.
 
