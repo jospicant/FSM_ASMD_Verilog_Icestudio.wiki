@@ -20,7 +20,7 @@ En estas imágenes podemos diferenciar las siguientes partes:
 
 ### Ejemplo de Diagrama de estado
 
-A continuación, podemos ver un ejemplo de un diagrama de estado con el fin de aclarar más los conceptos explicados.
+A continuación, podemos ver un ejemplo de un diagrama de estado con el fin de aclarar más los conceptos explicados.  
 Dado un sistema compuesto de:
 * Dos pulsadores A y B  
 * Dos leds D1 y D2  
