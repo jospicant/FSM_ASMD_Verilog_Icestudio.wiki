@@ -33,7 +33,7 @@ En este ejemplo, se han definido cuatro posibles estados (E0,E1,E2 y E3), partim
 
 Podemos representar el comportamiento en la siguiente tabla de transiciones: 
 
-| Estado Actual | (Entradas) A  B | Siguiente Estado |  (Salidas) Led1 Led2  |
+| Estado Actual | (Entradas) A  B | Siguiente Estado |  (Salidas) D1 D2      |
 | :-----------: | :--------------: | :--------------: | :------------------: |
 | E0            |            0  0  | E0               |   0  0               |
 | E0            |            1  0  | E1               |   0  1               |
@@ -51,10 +51,10 @@ Podemos representar el comportamiento en la siguiente tabla de transiciones:
 | E3            |            1  0  | E2               |   1  0               |
 | E3            |            0  1  | E0               |   0  0               |
 
-** A=1         ( equivale a pulsar el pulsador A )  
-B=1         ( Equivale a pulsar el pulsador B )  
-Led1 = 1    ( Equivale a encender el diodo 1  )  
-Led2 = 1    ( Equivale a encender el diodo 2  )**  
+*A=1         ( equivale a pulsar el pulsador A )*   
+*B=1         ( Equivale a pulsar el pulsador B )*  
+*Led1 = 1    ( Equivale a encender el diodo 1  )*   
+*Led2 = 1    ( Equivale a encender el diodo 2  )*   
 
 Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la siguiente forma:
 
