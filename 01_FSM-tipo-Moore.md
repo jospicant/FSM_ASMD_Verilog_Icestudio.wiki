@@ -6,7 +6,7 @@ En el desarrollo de sistemas digitales es muy habitual emplear máquinas de esta
 Cuando se empieza a diseñar un sistema digital, tenemos una primera fase (quizás la más importante) de recoger toda la información disponible para captar con la mayor perfección posible los requerimientos que nuestro sistema digital tiene que cumplir.
 Una vez recopiladas las especificaciones/requerimientos que debe cumplir nuestro sistema, se emplean herramientas gráficas para poder plasmar visualmente lo que deseamos, para ello, se emplean "diagramas de flujo" que pueden ser convertidos en  "diagramas de máquinas de estado" con el objetivo de ir acercándo la especificación hacia el desarrollo digital.
 
-### Diagrama de estado.
+## Diagrama de estado.
 
 Una máquina de estados del tipo Moore se forma usando un estructura de grafo como la que mostramos en la siguiente figura:
 
