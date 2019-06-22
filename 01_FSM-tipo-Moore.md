@@ -24,7 +24,46 @@ A continuación, podemos ver un ejemplo de un diagrama de estado con el fin de a
 
 ![Diagrama de estado](./imagenes/01/02.jpg)
 
-En este ejemplo tendremos se han definido cuatro posibles estados (E0,E1,E2 y E3), partimos de un estado inicial E0 e iremos cambiando de un estado a otro en función del valor obtenido en las entradas (pulsadores).
+En este ejemplo, se han definido cuatro posibles estados (E0,E1,E2 y E3), partimos de un estado inicial E0 e iremos cambiando de un estado a otro en función del valor obtenido en las entradas (pulsadores A y B), dependiendo  del estado en el que nos encontremos, obtendremos salidas diferentes, en el estado E0 el valor obtenido en la salida será 0 (00 en binario), en E1 la salida será 1 (01 bibario), en E2 la salida será 2 (10 binario) y en el estado E3 la salida será 3 (11 binario). Recalcar que en una máquina de Moore el valor que se obtiene en las salidas depende única y exclusivamente del estado en el que nos encontremos.
+
+Podemos representar el comportamiento en la siguiente tabla de transiciones: 
+
+| Estado Actual | (Entradas) A  B | Siguiente Estado |  (Salidas) Led1 Led2  |
+| :-----------: | :--------------: | :--------------: | :------------------: |
+| E0            |            0  0  | E0               |   0  0               |
+| E0            |            1  0  | E1               |   0  1               |
+| E0            |            0  1  | E3               |   1  1               |
+|	            |                  |                  |                      |
+| E1            |            0  0  | E1               |   0  1               |
+| E1            |            1  0  | E0               |   0  0               |
+| E1            |            0  1  | E2               |   0  1               |
+|               |                  |                  |                      |
+| E2            |            0  0  | E2               |   1  0               |
+| E2            |            1  0  | E3               |   1  1               |
+| E2            |            0  1  | E1               |   0  1               |
+|               |                  |                  |                      |
+| E3            |            0  0  | E3               |   1  1               |
+| E3            |            1  0  | E2               |   1  0               |
+| E3            |            0  1  | E0               |   0  0               |
+
+A=1         ( equivale a pulsar el pulsador A ) 
+B=1         ( Equivale a pulsar el pulsador B )
+Led1 = 1    ( Equivale a encender el diodo 1  )
+Led2 = 1    ( Equivale a encender el diodo 2  )
+
+Esto se leería de izquierda a derecha y de arriba hacia abajo, seria de la siguiente forma:
+
+* Si estamos en el estado E0 y las entradas A B están a 0 0  el siguiente estado al que pasaríamos sería el estado E0 (nos mantenemos en el mismo estado) y el valor de las salidas Led1 Led2 serían 0 0.
+
+* Si estamos en el estado E0 y las entradas A B están a 1 0  el siguiente estado al que pasaríamos sería el estado E1 y el valor de las salidas Led1 Led2 serían 0 1.
+
+* Si estamos en el estado E0 y las entradas A B están a 0 1  el siguiente estado al que pasaríamos sería el estado E3 y el valor de las salidas Led1 Led2 sería 0 0.
+
+* .... (leemos de igual forma hasta llegar a la última línea de la tabla)
+
+* Si estamos en el estado E3 y las entradas A B están a 0 1  el siguiente estado al que pasaríamos sería el estado E0 y el valor de las salidas Led1 Led2 sería 0 0.
+
+
 
 
 
