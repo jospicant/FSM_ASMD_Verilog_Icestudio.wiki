@@ -68,6 +68,22 @@ Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la sigui
 
 * Si estamos en el estado E3 y las entradas A B están a 0 1  el siguiente estado al que pasaríamos sería el estado E0 y el valor de las salidas Led1 Led2 sería 0 0.
 
+### Estructura de una máquina de estados.
+
+Como vemos en la siguiente figura, una máquina de estados la podemos dividir en 3 partes:
+
+![Partes de una máquina de estados](./imagenes/01/02_a.jpg)
+
+1. La parte **"1"**, a la izquierda de la figura, estará formada por un **"circuito combinacional"** que recibe como entradas, el valor del **"estado actual"** y las señales de **"entrada"** del sistema a diseñar. Este circuito combinacional será el encargado de calcular el **"siguiente estado"** al cual irá nuestro sistema digital.
+
+2. La parte **"2"**, estará formada por un **"circuito secuencial"** que será la parte encargada de cargar el nuevo estado en el cual se encuentra el sistema, esto se  realiza mediante un conjunto de biestables que serán los que den la **capacidad de recordar ( memorizar )** en que estado estamos en todo momento. Los biestables se actualizarán en cada ciclo de reloj, encargándose de cargar, el estado correcto en el que nos encontramos en cada ciclo de reloj.
+
+3. La parte **"3", estará formada por un **"circuito combinacional"** que será la encargada de calcular las señales de salida que obtendrá el sistema. En este gráfico podemos ver dos partes "3 (3a y 3b)" ya que la salida se puede obtener siguiendo dos formas distintas, obteniendo así dos tipos de máquinas distintas, **Mealy** o **Moore**, aunque estamos tratando la máquina de Moore, se aprovecha para hacer un pequeño inciso de la máquina de Mealy ya que comparten dos partes comunes.
+La **Máquina de Moore"** se caracteriza porque las salidas se obtienen única y exclusivamente del **estado actual** en el que nos encontramos, por eso, este bloque *3a* recibirá solo como entradas el valor del *estado actual*. Por otra parte, en la **"Máquina de Mealy**" el valor de las salidas se obtienen tanto del *estado actual* en el que nos encontramos como del *valor de las entradas* que tengamos, esta característica de la Máquina de Mealy le permite cambiar el valor de la salida de forma *asíncrona*, si algún valor de la entrada cambia, la salida puede que cambie de inmediato ya que el circuito combinacional de la salida *(bloque 3)* responderá de inmediato ( no tiene que esperar al siguiente ciclo de reloj para reaccionar).
+
+
+
+
 
 
 
