@@ -79,8 +79,116 @@ Como vemos en la siguiente figura, una máquina de estados la podemos dividir en
 2. La parte **"2"**, estará formada por un **"circuito secuencial"** que será la parte encargada de cargar el nuevo estado en el cual se encuentra el sistema, esto se  realiza mediante un conjunto de biestables que serán los que den la **capacidad de recordar ( memorizar )** en que estado estamos en todo momento. Los biestables se actualizarán en cada ciclo de reloj, encargándose de cargar, el estado correcto en el que nos encontramos en cada ciclo de reloj.
 
 3. La parte **"3"**, estará formada por un **"circuito combinacional"** que será la encargada de calcular las señales de salida que obtendrá el sistema. En este gráfico podemos ver dos partes "3 (3a y 3b)" ya que la salida se puede obtener siguiendo dos formas distintas, obteniendo así dos tipos de máquinas distintas, **Mealy** o **Moore**, aunque estamos tratando la máquina de Moore, se aprovecha para hacer un pequeño inciso de la máquina de Mealy ya que comparten dos partes comunes.
-La **Máquina de Moore"** se caracteriza porque las salidas se obtienen única y exclusivamente del **estado actual** en el que nos encontramos, por eso, este bloque *3a* recibirá solo como entradas el valor del *estado actual*. Por otra parte, en la **"Máquina de Mealy**" el valor de las salidas se obtienen tanto del *estado actual* en el que nos encontramos como del *valor de las entradas* que tengamos, esta característica de la Máquina de Mealy le permite cambiar el valor de la salida de forma *asíncrona*, si algún valor de la entrada cambia, la salida puede que cambie de inmediato ya que el circuito combinacional de la salida *(bloque 3)* responderá de inmediato ( no tiene que esperar al siguiente ciclo de reloj para reaccionar).
+La **Máquina de Moore"** se caracteriza porque las salidas se obtienen única y exclusivamente del **estado actual** en el que nos encontramos, por eso, este bloque *3a* recibirá solo como entradas el valor del *estado actual*. Por otra parte, en la **"Máquina de Mealy**" el valor de las salidas se obtienen tanto del *estado actual* en el que nos encontramos como del *valor de las entradas* que tengamos, esta característica de la Máquina de Mealy le permite cambiar el valor de la salida de forma *asíncrona*, si algún valor de la entrada cambia, la salida puede que cambie de inmediato ya que el circuito combinacional de la salida *(bloque 3b)* responderá de inmediato ( no tiene que esperar al siguiente ciclo de reloj para reaccionar). En la máquina de Mealy realmente el *bloque 3b* y el *bloque 1* serían el mismo bloque.
 
+Nuestro ejemplo de la máquina de Moore, lo podemos agrupar en un módulo verilog como el que mostramos a continuación:
+
+```
+// Máquina de Moore
+
+module my_moore1(clk,reset,inA,inB,OutA,OutB);
+
+input clk,reset,inA,inB;
+output OutA,OutB;
+reg OutA,OutB;
+reg[1:0] estado_actual,estado_siguiente;
+
+parameter E0=0,E1=1,E2=2,E3=3;   // 4 estados posibles
+
+//*********************************  Parte 1  ****************************************************************
+//Parte combinacional formada por procedimiento  "always @( entradas y estado_actual )" **********************
+//************************************************************************************************************
+
+always @(inA or inB or estado_actual)
+
+begin
+
+	case(estado_actual)
+	
+		E0:begin
+			case ({inA,inB})
+				0:estado_siguiente=E0;
+				1:estado_siguiente=E3;
+				2:estado_siguiente=E1;
+				default:estado_siguiente=E0;
+			endcase
+		   end
+		   
+		E1:begin
+			case ({inA,inB})
+				0:estado_siguiente=E1;
+				1:estado_siguiente=E2;
+				2:estado_siguiente=E0;
+				default:estado_siguiente=E1;
+			endcase
+		   end
+		   
+		E2:begin
+			case ({inA,inB})
+				0:estado_siguiente=E2;
+				1:estado_siguiente=E1;
+				2:estado_siguiente=E3;
+				default:estado_siguiente=E2;
+			endcase
+		   end
+		   
+		E3:begin
+			case ({inA,inB})
+				0:estado_siguiente=E3;
+				1:estado_siguiente=E0;
+				2:estado_siguiente=E2;
+				default:estado_siguiente=E3;
+			endcase
+		   end
+		   
+		default:estado_siguiente=E0;
+		
+	endcase
+end
+
+
+
+// ************************** Parte 2 *****************************************************
+// Parte secuencial, el estado_actual capturará el nuevo estado (estado_siguiente) ********
+// ****************************************************************************************
+
+always @(posedge clk or posedge reset)
+begin
+  if(reset) estado_actual<=E0;
+  else estado_actual <= estado_siguiente;
+end
+
+
+
+// **********************  Parte 3 (3a) ************************************************************
+// Parte combinacional, se asigna un valor de salida en función del estado en el que nos encontramos
+//**************************************************************************************************
+
+always @(estado_actual)
+begin
+	case(estado_actual)
+	  E0:{OutA,OutB}=0;
+	  E1:{OutA,OutB}=1;
+	  E2:{OutA,OutB}=2;
+	  E3:{OutA,OutB}=3;
+	  default: {OutA,OutB}=0;
+	endcase
+end
+
+endmodule
+```
+
+Este módulo lo podemos importar directamente a nuestro módulo creado en Icestudio para usarlo en un ejemplo y ver el funcionamiento de nuestra máquina de estado. La forma de añadir un fichero verilog directamente a nuestro módulo Icestudio es usando **//@include fichero.v** y además, dicho fichero \*.v debe estar dentro del mismo directorio donde está el modulo de Icestudio.
+
+En la siguiente figura vemos como incluimos el fichero verilog dentro de un bloque de código en icestudio.
+
+![bloque desde fichero verilog](./imagenes/01/03_ModuloVerilog,jpg)
+
+en dicho bloque creamos una instancia del módulo que contiene nuestro fichero verilog para crear el módulo que contiene la máquina de estado, creando así nuestra máquina de estado.
+
+Realizamos un ejemplo en Icestudio donde usamos nuestra máquina de estado (Modulo_verilog) para comprobar el correcto funcionamiento, añadimos dos botones ( con sincronismo, debouncer y detector de flanco positivo crear un pulso cada vez que se pulse uno de los pulsadores ) y dos leds de salida D1, D2.
+
+![Ejemplo Moore](./imagenes/01/03_Ejemplo_Modulo_Verilog.jpg)
 
 
 
