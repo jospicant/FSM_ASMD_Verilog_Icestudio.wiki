@@ -182,7 +182,7 @@ Este módulo lo podemos importar directamente a nuestro módulo creado en Icestu
 
 En la siguiente figura vemos como incluimos el fichero verilog dentro de un bloque de código en icestudio.
 
-![bloque desde fichero verilog](./imagenes/01/03_ModuloVerilog,jpg)
+![bloque desde fichero verilog](./imagenes/01/03_ModuloVerilog.jpg)
 
 en dicho bloque creamos una instancia del módulo que contiene nuestro fichero verilog para crear el módulo que contiene la máquina de estado, creando así nuestra máquina de estado.
 
