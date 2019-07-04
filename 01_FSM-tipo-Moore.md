@@ -11,7 +11,7 @@ Una vez recopiladas las especificaciones/requerimientos que debe cumplir nuestro
 Una máquina de estados del tipo Moore se forma usando un estructura de grafo como la que mostramos en las siguientes figuras:
 
 ![Diagrama de estado](./imagenes/01/01.svg)
-![Diagrama de estado](./imagenes/01/01_a.svg)
+![Diagrama de estado](./imagenes/01/01_a.jpg)
 
 En estas imágenes podemos diferenciar las siguientes partes:
 
