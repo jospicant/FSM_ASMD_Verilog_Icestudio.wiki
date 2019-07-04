@@ -190,7 +190,11 @@ Realizamos un ejemplo en Icestudio donde usamos nuestra máquina de estado (Modu
 
 ![Ejemplo Moore](./imagenes/01/03_Ejemplo_Modulo_Verilog.jpg)
 
+### Resultado Final
 
+Tras cargar el ejemplo a nuestra placa ( "Icestick") podemos ver como se va cambiando de éstado al ir pulsando los pulsadores A y B.
+
+![Video Máquina de Estado 0](./videos/01/00_moore.gif)
 
 
 
