@@ -31,7 +31,7 @@ Se puede realizar a lápiz y papel...
 
 ![Diagrama de estado](./imagenes/01/02.jpg)  
 
-O podemos usar programas como **"Qfsm"** para realizar diagramas de estado, inkscape u otros para dibujasr dichos diagramas de estado.  
+O podemos usar programas como **"Qfsm"** para realizar diagramas de estado, inkscape u otros para dibujar dichos diagramas de estado.  
 
 ![Diagrama de estado Qfsm](./imagenes/01/02.png)
 
@@ -39,7 +39,7 @@ En este ejemplo, se han definido cuatro posibles estados (E0,E1,E2 y E3), partim
 
 Podemos representar el comportamiento en la siguiente tabla de transiciones: 
 
-| Estado Actual | (Entradas) A  B | Siguiente Estado |  (Salidas) D1 D2      |
+| Estado Actual | (Entradas) A  B | Siguiente Estado |  (Salidas) D2 D1      |
 | :-----------: | :--------------: | :--------------: | :------------------: |
 | E0            |            0  0  | E0               |   0  0               |
 | E0            |            1  0  | E1               |   0  1               |
