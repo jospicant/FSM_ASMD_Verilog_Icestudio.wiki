@@ -28,8 +28,11 @@ Dado un sistema compuesto de:
 Representaremos el comportamiento que queremos que cumpla nuestro sistema al pulsar los pulsadores A y B mediante el siguiente diagrama de estado.
 
 Se puede realizar a lápiz y papel...  
+
 ![Diagrama de estado](./imagenes/01/02.jpg)  
+
 O podemos usar programas como **"Qfsm"** para realizar diagramas de estado, inkscape u otros para dibujasr dichos diagramas de estado.  
+
 ![Diagrama de estado Qfsm](./imagenes/01/02.png)
 
 En este ejemplo, se han definido cuatro posibles estados (E0,E1,E2 y E3), partimos de un estado inicial E0 e iremos cambiando de un estado a otro en función del valor obtenido en las entradas (pulsadores A y B), dependiendo  del estado en el que nos encontremos, obtendremos salidas diferentes, en el estado E0 el valor obtenido en la salida será 0 (00 en binario), en E1 la salida será 1 (01 bibario), en E2 la salida será 2 (10 binario) y en el estado E3 la salida será 3 (11 binario). Recalcar que en una máquina de Moore el valor que se obtiene en las salidas depende única y exclusivamente del estado en el que nos encontremos.
