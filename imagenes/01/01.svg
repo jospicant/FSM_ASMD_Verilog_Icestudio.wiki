@@ -7,11 +7,11 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="136.525mm"
-   height="143.228mm"
+   width="102.3758mm"
+   height="101.32652mm"
    version="1.2"
    id="svg140"
-   sodipodi:docname="Qfsm01.svg"
+   sodipodi:docname="01.svg"
    inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
   <metadata
      id="metadata144">
@@ -37,9 +37,9 @@
      inkscape:window-height="1046"
      id="namedview142"
      showgrid="false"
-     inkscape:zoom="1.7438397"
-     inkscape:cx="231.32266"
-     inkscape:cy="385.09374"
+     inkscape:zoom="0.61654044"
+     inkscape:cx="107.35356"
+     inkscape:cy="199.17717"
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
@@ -56,9 +56,9 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
-       style="vector-effect:non-scaling-stroke;fill-rule:evenodd;fill:none"
+       style="vector-effect:non-scaling-stroke;fill:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
        id="path8"
        d="m 1316,555 c 0,33.137 -26.86,60 -60,60 -33.14,0 -60,-26.863 -60,-60 0,-33.137 26.86,-60 60,-60 33.14,0 60,26.863 60,60" />
@@ -69,7 +69,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill:none;fill-rule:evenodd;stroke:#000000;stroke-opacity:1"
        inkscape:connector-curvature="0"
@@ -159,7 +159,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <text
        style="font-style:normal;font-weight:400;font-size:8px;font-family:Helvetica;fill:#000000;fill-opacity:1;stroke:none"
        id="text16"
@@ -180,7 +180,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:non-scaling-stroke;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -193,7 +193,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -201,14 +201,14 @@
        d="m 1170,329 c 0,33.137 -26.86,60 -60,60 -33.14,0 -60,-26.863 -60,-60 0,-33.137 26.86,-60 60,-60 33.14,0 60,26.863 60,60" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:11.33858268px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;"
+       style="font-style:normal;font-weight:normal;font-size:11.33858299px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
        x="1101.4183"
        y="367.08215"
        id="text3981"><tspan
          sodipodi:role="line"
          id="tspan3979"
          x="1101.4183"
-         y="403.57538" /></text>
+         y="377.4267" /></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:9.44881916px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
@@ -226,7 +226,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <text
        style="font-style:normal;font-weight:400;font-size:8px;font-family:Helvetica;fill:#000000;fill-opacity:1;stroke:none"
        id="text32"
@@ -247,7 +247,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -260,7 +260,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -273,7 +273,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -286,7 +286,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -299,7 +299,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:non-scaling-stroke;fill-rule:evenodd;stroke:#000000;stroke-opacity:1"
        inkscape:connector-curvature="0"
@@ -312,7 +312,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -325,7 +325,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:non-scaling-stroke;fill-rule:evenodd;stroke:#000000;stroke-opacity:1"
        inkscape:connector-curvature="0"
@@ -338,7 +338,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -351,7 +351,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:non-scaling-stroke;fill-rule:evenodd;stroke:#000000;stroke-opacity:1"
        inkscape:connector-curvature="0"
@@ -364,7 +364,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -377,7 +377,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <polyline
        style="vector-effect:none;fill:none"
        id="polyline120"
@@ -389,7 +389,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:none;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -402,14 +402,14 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)" />
+     transform="translate(-953,-232.03362)" />
   <g
      style="font-style:normal;font-weight:400;font-size:8px;font-family:Helvetica;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:square;stroke-linejoin:bevel"
      id="g132"
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <path
        style="vector-effect:non-scaling-stroke;fill-rule:evenodd"
        inkscape:connector-curvature="0"
@@ -422,7 +422,7 @@
      font-style="normal"
      font-weight="400"
      font-size="8"
-     transform="translate(-942,-222)">
+     transform="translate(-953,-232.03362)">
     <text
        style="font-style:normal;font-weight:400;font-size:8px;font-family:Helvetica;fill:#000000;fill-opacity:1;stroke:none"
        id="text134"

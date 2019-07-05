@@ -192,7 +192,7 @@ Realizamos un ejemplo en Icestudio donde usamos nuestra máquina de estado (Modu
 
 ### Resultado Final
 
-Tras cargar el ejemplo a nuestra placa ( "Icestick") podemos ver como se va cambiando de éstado al ir pulsando los pulsadores A y B.
+Tras cargar el ejemplo a nuestra placa ( "Icestick") podemos ver como se va cambiando de estado al ir pulsando A y B.
 
 ![Video Máquina de Estado 0](./videos/01/00_moore.gif)
 
