@@ -20,7 +20,7 @@ Desde **Qfsm**
 
 ![Qfsm](./imagenes/03/00.jpg)
 
-Creamos una nueva máquina de estados donde especificamos el nombre, cuantas entradas tenemos y salidas Moore/Mealy que contiene, también podemos añadir una pequeña descripción de nuestro sistema.
+Creamos una nueva máquina de estados **File-->New** donde especificamos el nombre, cuantas entradas tenemos y salidas Moore/Mealy que contiene, también podemos añadir una pequeña descripción de nuestro sistema.
 
 ![Nueva FSM](./imagenes/03/01.jpg)
 
@@ -29,6 +29,21 @@ En nuestro caso configuramos:
 * 2 entradas  A B
 * 2 salidas Moore (El valor de salida depende única y exclusivamente del esrtado en el que nos encontramos)
 * Añadimos una pequeña descripción
+
+Empezaremos por introducir los Estados desde el menú  **State-->New** o desde el botón rápido de **Add State**
+
+![Add State](./imagenes/03/02_estados.jpg)
+
+Para cada estado, configuraremos en otras cosas, el **nombre del estado**, el **código** binario que se le asigna a dicho estado, valor que asignamos a las **salidas Moore** cuando nos encontramos en dicho estado, tamaño y grosor de la línea,etc.
+
+Continuamos añadiendo las transiciones desde el menú **Transition-->New** o desde el botón rápido de **Add Transition**
+A continuación podemos ver un ejemplo de como se añaden transiciones:
+
+![Add Transition](./imagenes/03/03_transicion.gif)  
+
+
+
+
 
 
 
