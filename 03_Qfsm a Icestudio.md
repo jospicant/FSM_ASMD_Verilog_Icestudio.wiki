@@ -9,7 +9,7 @@ Vamos a intentar explicar como podemos crear una máquina de estados finitos des
 * Software **Icestudio** [Icestudio](https://icestudio.io/#lk-download)
 * Nuestra FPGA favorita soportada por **Icestudio** [Boards soportadas](https://github.com/FPGAwars/icestudio)
 
-### Creando el diagrama de estados en QFSM.
+## Creando el diagrama de estados en QFSM.
 
 Vamos a realizar el siguiente **Diagrama de estados** como ejercicio didáctico.  
 Tendremos dos pulsadores A y B como valores de entrada y dos leds D2 D1 como salidas del sistema.
@@ -68,7 +68,7 @@ Una vez exportado, hay que editar el fichero verilog y corregir dos detalles:
 
 Llegados aquí, habremos terminado con **Qfsm** y empezaremos a trabajar con **Icestudio.**
 
-### Creando módulo FSM con Icestudio.
+## Creando módulo FSM con Icestudio.
 
 Desde Icestudio, crearemos un bloque de código donde incluiremos el fichero verilog exportado con la directiva **//@include fichero.v** y creando una instancia de nuestra máquina de estados finitos llamando al módulo que contiene nuestra máquina.
 Añadiremos entradas y salidas necesarias a nuestro bloque de código teniendo así terminado nuestro módulo (contiene la máquina de estado finitos).
