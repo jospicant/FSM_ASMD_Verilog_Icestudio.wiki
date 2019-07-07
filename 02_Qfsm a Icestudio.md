@@ -41,6 +41,21 @@ A continuación podemos ver un ejemplo de como se añaden transiciones:
 
 ![Add Transition](./imagenes/03/03_transicion.gif)  
 
+Con la herramienta de **selección** podemos mover los estados y las flechas de las transiciones a nuestro gusto para que quede todo ordenado.  
+
+## Simulación del Diagrama de Estados.
+
+Una vez montado nuestro diagrama de estados, se puede simular desde el menú ** Machine-->Simulate** o desde el menú rápido de **simulate**
+
+Podemos ver la simulación en el siguiente fichero GIF  
+
+![Machine-->Simulate](./imagenes/03/04_Simulate.gif)  
+
+
+
+
+
+
 
 
 
