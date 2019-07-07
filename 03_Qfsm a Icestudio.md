@@ -64,6 +64,44 @@ Una vez exportado, hay que editar el fichero verilog y corregir dos detalles:
 * Elmiminar punto y coma que añade de más en el primer "end" del primer bloque "always"
 
 ![Corregir Exportación](./imagenes/03/05_Export.jpg)  
+![Corrección](./imagenes/03/05A_Export.jpg)
+
+Llegados aquí, habremos terminado con **Qfsm** y empezaremos a trabajar con **Icestudio.**
+
+### Creando módulo FSM con Icestudio.
+
+Desde Icestudio, crearemos un bloque de código donde incluiremos el fichero verilog exportado con la directiva **//@include fichero.v** y creando una instancia de nuestra máquina de estados finitos llamando al módulo que contiene nuestra máquina.
+Añadiremos entradas y salidas necesarias a nuestro bloque de código teniendo así terminado nuestro módulo (contiene la máquina de estado finitos).
+
+En la siguiente figura vemos como se crea el módulo:
+
+![Módulo FSM](./imagenes/03/06_Instancia.jpg)
+[Modulo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_Moore_04_Qfsm.ice)
+
+Con el módulo que contiene nuestra máquina de estados, creamos un ejemplo donde añadimos las entradas para los pulsadores A y B( Sincronización-debouncer y detector de flanco ) así como las salidas a los diodos D2, D1.
+
+![Ejemplo FSM](./imagenes/03/07_Ejemplo.jpg)
+[Ejemplo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/Ejemplo_Moore_04.ice)
+
+Conectaremos los pulsadores a los puertos de entrada configurados ( Pmod1 (A) y Pmod7 (B) en mi IceStick ) y cargaremos el ejemplo.
+
+## Resultado final
+
+En el siguiente GIF podemos ver el resultado obtenido.
+
+![Prueba FSM](./videos/00_moore.gif)
+
+## Resumiendo.
+
+Hemos podido ver como podemos integrar **Qfsm** a **Icestudio** y beneficiarnos de ambos para realizar máquinas de estado de forma sencilla.
+
+
+
+
+
+
+
+
 
 
 
