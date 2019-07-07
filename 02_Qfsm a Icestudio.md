@@ -11,9 +11,24 @@ Vamos a intentar explicar como podemos crear una máquina de estados finitos des
 
 ### Creando el diagrama de estados en QFSM.
 
-Vamos a realizar el siguiente **Diagrama de estados** como ejercicio didáctico.
+Vamos a realizar el siguiente **Diagrama de estados** como ejercicio didáctico.  
 Tendremos dos pulsadores A y B como valores de entrada y dos leds D2 D1 como salidas del sistema.
 
 ![Diagrama de Estados](./imagenes/03/00.png)
+
+Desde **Qfsm**  
+
+![Qfsm](./imagenes/03/00.jpg)
+
+Creamos una nueva máquina de estados donde especificamos el nombre, cuantas entradas tenemos y salidas Moore/Mealy que contiene, también podemos añadir una pequeña descripción de nuestro sistema.
+
+![Nueva FSM](./imagenes/03/01.jpg)
+
+En nuestro caso configuramos:
+
+* 2 entradas  A B
+* 2 salidas Moore (El valor de salida depende única y exclusivamente del esrtado en el que nos encontramos)
+* Añadimos una pequeña descripción
+
 
 
