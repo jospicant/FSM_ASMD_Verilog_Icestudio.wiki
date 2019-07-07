@@ -89,7 +89,8 @@ Conectaremos los pulsadores a los puertos de entrada configurados ( Pmod1 (A) y 
 
 En el siguiente GIF podemos ver el resultado obtenido.
 
-![Prueba FSM](./videos/00_moore.gif)
+![Prueba FSM](./videos/03/00_moore.gif)
+
 
 ## Resumiendo.
 
