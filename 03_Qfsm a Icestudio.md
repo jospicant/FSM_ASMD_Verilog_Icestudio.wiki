@@ -58,6 +58,13 @@ Tras la exportación, habremos creado un fichero **FPGA_01.v** (nombre elegido p
 
 [FPGA_01.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FPGA_01.v)
 
+Una vez exportado, hay que editar el fichero verilog y corregir dos detalles:
+
+* Inicializar los registros  a cero.
+* Elmiminar punto y coma que añade de más en el primer "end" del primer bloque "always"
+
+![Corregir Exportación](./imagenes/03/05_Export.jpg)  
+
 
 
 
