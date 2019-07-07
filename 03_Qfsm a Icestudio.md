@@ -51,6 +51,15 @@ Podemos ver la simulación en el siguiente fichero GIF
 
 ![Machine-->Simulate](./imagenes/03/04_Simulate.gif)  
 
+## Exportar Diagrama a Verilog.
+
+**Qfsm** nos permite exportar a Verilog desde el menú  **File-->Export-->verilog HDL...** 
+Tras la exportación, habremos creado un fichero **FPGA_01.v** (nombre elegido para este ejemplo)
+
+[FPGA_01.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FPGA_01.v)
+
+
+
 
 
 
