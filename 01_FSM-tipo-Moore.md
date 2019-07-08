@@ -78,6 +78,8 @@ Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la sigui
 
 Como vemos en la siguiente figura, una máquina de estados la podemos dividir en 3 partes:
 
+**Figura 1**
+
 ![Partes de una máquina de estados](./imagenes/01/02_a.png)
 
 1. La parte **"1"**, a la izquierda de la figura, estará formada por un **"circuito combinacional"** que recibe como entradas, el valor del **"estado actual"** y las señales de **"entrada"** del sistema a diseñar. Este circuito combinacional será el encargado de calcular el **"siguiente estado"** al cual irá nuestro sistema digital.
@@ -202,7 +204,13 @@ Tras cargar el ejemplo a nuestra placa ( "Icestick") podemos ver como se va camb
 
 ![Video Máquina de Estado 0](./videos/01/00_moore.gif)
 
+## Diseñando por bloques.
 
+Hemos visto como introducir todo el fichero verilog en nuestro bloque de código Icestudio, ahora, vamos a mostrar, con el fin de verlo de forma más gráfica el mismo diseño siguiendo la estructura de la **Figura 1**.  
+
+Vamos a desglosar el código verilog en los tres bloques básicos comentados ( parte 1 , parte 2 y parte 3a) obteniendo el siguiente módulo en Icestudio:
+
+[Partes FSM](./imagenes/01/04_BloquesFSM.jpg)  
 
 
 
