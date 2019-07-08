@@ -210,7 +210,109 @@ Hemos visto como introducir todo el fichero verilog en nuestro bloque de código
 
 Vamos a desglosar el código verilog en los tres bloques básicos comentados ( parte 1 , parte 2 y parte 3a) obteniendo el siguiente módulo en Icestudio:
 
-[Partes FSM](./imagenes/01/04_BloquesFSM.jpg)  
+![Partes FSM](./imagenes/01/04_BloquesFSM.jpg)  
+
+Vamos a describir cada uno de las partes:
+
+### Parte 1. Bloque combinacional
+
+Este primer bloque, es un bloque combinacional que se encargará de calcular el **próximo estado** del sistema en función del **estado actual**y de las **entradas** que hayan presentes en ese momento.  
+
+**Salida del bloque  =  función ( entradas, estado actual del sistema)**
+
+Para crear este bloque  usameros el siguiente código verilog:
+
+```
+reg[1:0] estado_siguiente=0;
+
+parameter E0=0,E1=1,E2=2,E3=3;   // 4 estados posibles
+
+//*********************************  Parte 1  ****************************************************************
+//Parte combinacional formada por procedimiento  "always @( entradas y estado_actual )" **********************
+//************************************************************************************************************
+
+always @(inA,inB,estado_actual)
+
+begin
+
+	case(estado_actual)
+	
+		E0:begin
+			case ({inA,inB})
+				0:estado_siguiente=E0;
+				1:estado_siguiente=E3;
+				2:estado_siguiente=E1;
+				default:estado_siguiente=E0;
+			endcase
+		   end
+		   
+		E1:begin
+			case ({inA,inB})
+				0:estado_siguiente=E1;
+				1:estado_siguiente=E2;
+				2:estado_siguiente=E0;
+				default:estado_siguiente=E1;
+			endcase
+		   end
+		   
+		E2:begin
+			case ({inA,inB})
+				0:estado_siguiente=E2;
+				1:estado_siguiente=E1;
+				2:estado_siguiente=E3;
+				default:estado_siguiente=E2;
+			endcase
+		   end
+		   
+		E3:begin
+			case ({inA,inB})
+				0:estado_siguiente=E3;
+				1:estado_siguiente=E0;
+				2:estado_siguiente=E2;
+				default:estado_siguiente=E3;
+			endcase
+		   end
+		   
+		default:estado_siguiente=E0;
+		
+	endcase
+end
+
+
+```
+
+Con esta primera parte del código formamos nuestro bloque en Icestudio (Next_State), añadiendo las entradas y salidas necesarias:
+
+![Next_State](./imagenes/01/05_NextState.jpg)
+
+### Parte 2. Bloque Secuencial
+
+Este segundo bloque se encargará de capturar el **estado_siguinente** para convertirlo en el **estado_actual** del sistema.
+En resumen será un conjunto de biestables D que se encargarán de memorizar en todo momento el **estado** en el que se encuentra el sistema en cada ciclo de reloj.
+
+Usaremos el siguiente código para crear nuestro bloque en Icestudio:
+
+```
+reg[1:0] estado_actual=0;
+
+parameter E0=0,E1=1,E2=2,E3=3;   // 4 estados posibles
+
+
+// ************************** Parte 2 *****************************************************
+// Parte secuencial, el estado_actual capturará el nuevo estado (estado_siguiente) ********
+// ****************************************************************************************
+
+always @(posedge clk,posedge reset)
+begin
+  if(reset) estado_actual<=E0;
+  else estado_actual <= estado_siguiente;
+end
+
+```
+
+![Registos Estado](./imagenes/01/06_RegistrosEstado.jpg)
+
+
 
 
 
