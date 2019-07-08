@@ -312,7 +312,37 @@ end
 
 ![Registos Estado](./imagenes/01/06_RegistrosEstado.jpg)
 
+### Parte 3. Bloque Salida Combinacional Moore.
 
+Este bloque se encargará de presentar los valores correspondientes en las salidas en función única y exclusivamente del estado en el que nos encontremos (Mooore).
+
+   **Salida = función (estado actual)**
+
+Usaremos el siguiente código para describir esta parte combinacional:
+
+```
+reg OutA=0,OutB=0;
+parameter E0=0,E1=1,E2=2,E3=3;   // 4 estados posibles
+
+
+// **********************  Parte 3 (3a) ************************************************************
+// Parte combinacional, se asigna un valor de salida en función del estado en el que nos encontramos
+//**************************************************************************************************
+
+always @(estado_actual)
+begin
+	case(estado_actual)
+	  E0:{OutA,OutB}=0;
+	  E1:{OutA,OutB}=1;
+	  E2:{OutA,OutB}=2;
+	  E3:{OutA,OutB}=3;
+	  default: {OutA,OutB}=0;
+	endcase
+end
+
+```
+
+![Salida Moore](./imagenes/01/07_SalidaMoore.jpg)
 
 
 
