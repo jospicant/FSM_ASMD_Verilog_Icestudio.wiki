@@ -208,7 +208,9 @@ Tras cargar el ejemplo a nuestra placa ( "Icestick") podemos ver como se va camb
 
 Hemos visto como introducir todo el fichero verilog en nuestro bloque de código Icestudio, ahora, vamos a mostrar, con el fin de verlo de forma más gráfica el mismo diseño siguiendo la estructura de la **Figura 1**.  
 
-Vamos a desglosar el código verilog en los tres bloques básicos comentados ( parte 1 , parte 2 y parte 3a) obteniendo el siguiente módulo en Icestudio:
+Vamos a desglosar el código verilog en los tres bloques básicos comentados ( parte 1 , parte 2 y parte 3a) obteniendo el siguiente módulo en Icestudio:  
+
+**Figura 2**
 
 ![Partes FSM](./imagenes/01/04_BloquesFSM.jpg)  
 
@@ -342,7 +344,19 @@ end
 
 ```
 
-![Salida Moore](./imagenes/01/07_SalidaMoore.jpg)
+![Salida Moore](./imagenes/01/07_SalidaMoore.jpg)  
+
+Una vez creados los tres bloques, los podemos unir conforme se muestra en la **Figura 2** para formar el módulo completo que define a nuestra máquina FSM creada.
+
+![Mi Máquina](./imagenes/01/08_MiMoore.jpg)
+
+Con el cual creamos nuestro ejemplo, pudiendo grabar y probar en nuestra FPGA.
+
+![Ejemplo Mi_FSM](./imagenes/01/09_MiFSM.jpg)
+
+Hasta aquí, hemos visto como podemos estructurar una máquina de estados finitos por partes y tener una parte más visual de forma que sea quizás más fácil de comprender.
+
+
 
 
 
