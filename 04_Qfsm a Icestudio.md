@@ -56,7 +56,7 @@ Podemos ver la simulación en el siguiente fichero GIF
 **Qfsm** nos permite exportar a Verilog desde el menú  **File-->Export-->verilog HDL...** 
 Tras la exportación, habremos creado un fichero **FPGA_01.v** (nombre elegido para este ejemplo)
 
-[FPGA_01.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FPGA_01.v)
+[FPGA_01.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_04_Qfsm/FPGA_01.v)
 
 Una vez exportado, hay que editar el fichero verilog y corregir dos detalles:
 
@@ -76,12 +76,12 @@ Añadiremos entradas y salidas necesarias a nuestro bloque de código teniendo a
 En la siguiente figura vemos como se crea el módulo:
 
 ![Módulo FSM](./imagenes/03/06_Instancia.jpg)
-[Modulo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_Moore_04_Qfsm.ice)
+[Modulo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_04_Qfsm/FSM_Moore_04_Qfsm.ice)
 
 Con el módulo que contiene nuestra máquina de estados, creamos un ejemplo donde añadimos las entradas para los pulsadores A y B( Sincronización-debouncer y detector de flanco ) así como las salidas a los diodos D2, D1.
 
 ![Ejemplo FSM](./imagenes/03/07_Ejemplo.jpg)
-[Ejemplo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/Ejemplo_Moore_04.ice)
+[Ejemplo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_04_Qfsm/Ejemplo_Moore_04.ice)
 
 Conectaremos los pulsadores a los puertos de entrada configurados ( Pmod1 (A) y Pmod7 (B) en mi IceStick ) y cargaremos el ejemplo.
 
