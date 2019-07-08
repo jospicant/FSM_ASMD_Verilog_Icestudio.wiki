@@ -354,7 +354,7 @@ Con el cual creamos nuestro ejemplo, pudiendo grabar y probar en nuestra FPGA.
 
 ![Ejemplo Mi_FSM](./imagenes/01/09_MiFSM.jpg)
 
-Hasta aquí, hemos visto como podemos estructurar una máquina de estados finitos por partes y tener una parte más visual de forma que sea quizás más fácil de comprender.
+Hasta aquí, hemos visto como podemos estructurar una máquina de estados finitos por partes y tener una parte más visual de forma que sea, quizás, más fácil de comprender.
 
 
 
