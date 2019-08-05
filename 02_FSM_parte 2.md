@@ -1,7 +1,7 @@
 
 # Diseño de máquinas de estado finitas (FSM) sintetizables.
 
-Basándonos en el siguiente paper **Syntesizable Finite State Machine Design Techniques Using the New System Verilog 3.0 Enhnancements" SNUG-2003 San JOse,CA Voted Best Paper 2nd Place (Clifford E.Cummings Sunburst Design, Inc)...** vamos a intentar resumir y explicar como realizar FSM sintetizables de forma adecuada.
+Basándonos en el paper, **Syntesizable Finite State Machine Design Techniques Using the New System Verilog 3.0 Enhnancements" SNUG-2003 San JOse,CA Voted Best Paper 2nd Place (Clifford E.Cummings Sunburst Design, Inc)...** vamos a intentar resumir y explicar como realizar FSM sintetizables de forma adecuada.
 
 ## Guías a seguir:
 
@@ -28,7 +28,7 @@ Estas últimas dos guías ayudarán a evitar **race conditions**
 
 Tomando la siguiente máquina de estados, vamos a mostrar las distintas formas de  codificación  que se pueden aplicar:
 
-           **Figura 1. FSM**  
+**Figura 1. FSM**  
 
 ![fsm](./imagenes/02/03_fsm.jpg)  
 
