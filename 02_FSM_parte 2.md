@@ -3,7 +3,7 @@
 
 Basándonos en el siguiente paper **Syntesizable Finite State Machine Design Techniques Using the New System Verilog 3.0 Enhnancements" SNUG-2003 San JOse,CA Voted Best Paper 2nd Place (Clifford E.Cummings Sunburst Design, Inc)...** vamos a intentar resumir y explicar como realizar FSM sintetizables de forma adecuada.
 
-### Guías a seguir:
+## Guías a seguir:
 
 * Realizar un módulo por cada diseño FSM 
 * Usa **parameter**(locales) para definir los estados en vez de **\`define**(globales), hay que pensar muy bien si se debe usar una constante de forma global.
@@ -16,7 +16,7 @@ Podemos ver en la siguiente figura la forma inadecuada del uso de **define** usa
 
 La forma correcta sería:  
 
-![Define](./imagenes/02/02_paramenters.jpg)
+![Define](./imagenes/02/02_parameters.jpg)
 
 * Declarar  **state,next** después de asignar los parámetros, algunas herramientas de optimización necesitan tener las asignaciones de los parámetros antes de declarar **state y next ( actual y siguiente )** 
 
@@ -24,16 +24,17 @@ La forma correcta sería:
 * Todos los bloques **always** combinacionales (usa una lista sensible de señales sin reloj), deben usar asignaciones **blocking =**
 Estas últimas dos guías ayudarán a evitar **race conditions**
 
-### Revisión de diferentes estilos de codificación para realizar FSM en Verilog
+## Revisión de diferentes estilos de codificación para realizar FSM en Verilog
 
 Tomando la siguiente máquina de estados, vamos a mostrar las distintas formas de  codificación  que se pueden aplicar:
 
-**Figura 1. FSM**
+           **Figura 1. FSM**  
+
 ![fsm](./imagenes/02/03_fsm.jpg)  
 
 En este ejemplo se define una  máquina de 4 estados con una señal asíncrona de reset (a nivel bajo) **rst_n**, una señal de reloj **clk**, dos señales de entrada **go** y **ws (wait state)**  y dos señales de salida **rd (read)** y **ds (done strobe)**. Si no se indica, por defecto, rd=0 y ds=0.
 
-### Estilo A. Usando dos bloques always con salidas combinacionales (BUEN ESTILO)
+## Estilo A. Usando dos bloques always con salidas combinacionales (BUEN ESTILO)
 
 En la siguiente figura podemos ver un diagrama de bloques Moore:
 
@@ -112,9 +113,28 @@ Si nos colocamos con el ratón sobre alguno de los cables como por ejemplo el de
 
 Podemos crear un módulo en **Icestudio** añadiendo el código en un bloque de código de Icestudio y  así obtener un módulo que estará formado por la máquina de estados deseada.
 
-[Ejemplo EstiloA](https://raw.githubusercontent.com/jospicant/FSM_ASMD_Verilog_Icestudio/master/02_FSM_Styles/estiloA.ice)
+[Ejemplo EstiloA](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/02_FSM_Styles/estiloA.ice)
 
 ![Ejemplo](./imagenes/02/01_EstiloA.jpg)
+
+Notas:
+
+* El bloque combinacional always está formado por una lista sensible a cambios sobre la variable **state** y todas **las entradas** posibles que tiene afectan a dicho módulo ( no nos podemos dejar ninguna fuera de la lista de sensibilidad al cambio).
+* En el bloque combinacional always al inicio del bloque se asigna un valor por defecto a la variable **next**, de igual forma, al inicio antes del **case** se asignan valores por defecto para las salidas ( esto, elimina la creación de latches y reduce la cantidad de código requerido para codificar las salidas en el **case** ). Otra forma de hacer esto sería usando **default: ** en el **case**.
+* En los estados donde el valor de salida no toma el valor por defecto ( puesto al inicio del always antes del case ), la asignación del valor de salida se pone una única vez por cada estado.
+* Para una códificación clara, se alinean todos los **next** en una columna.
+
+Un truco común que se usa en todas las codificaciones de FSM es poner como defecto a la variable **next ='bx** justo debajo de la lista de sensibilidad del bloque always. **X's** ayuda a debugear el sistema durante una simulación. Asignación X ayuda a resaltar errores en la simulación porque si olvidas hacer alguna asignación **next** en algún lugar del bloque combinacional always, la variable de estado **next** se mostrará con valor X's en todos los puntos donde la asignación se te ha olvidado (por ejemplo si en una de las opciones del case no se ha añadido ningún valor a **next** cuando entre a ese estado se mostrará el valor de **next=xx** y eso significaría que para ese estado no se ha codificado valor para **next**).  
+
+
+
+
+
+
+
+
+
+
 
 
 
