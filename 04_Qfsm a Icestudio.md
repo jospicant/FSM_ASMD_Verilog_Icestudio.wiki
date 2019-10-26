@@ -14,15 +14,15 @@ Vamos a intentar explicar como podemos crear una máquina de estados finitos des
 Vamos a realizar el siguiente **Diagrama de estados** como ejercicio didáctico.  
 Tendremos dos pulsadores A y B como valores de entrada y dos leds D2 D1 como salidas del sistema.
 
-![Diagrama de Estados](./imagenes/03/00.png)
+![Diagrama de Estados](./imagenes/04/00.png)
 
 Desde **Qfsm**  
 
-![Qfsm](./imagenes/03/00.jpg)
+![Qfsm](./imagenes/04/00.jpg)
 
 Creamos una nueva máquina de estados **File-->New** donde especificamos el nombre, cuantas entradas tenemos y salidas Moore/Mealy que contiene, también podemos añadir una pequeña descripción de nuestro sistema.
 
-![Nueva FSM](./imagenes/03/01.jpg)
+![Nueva FSM](./imagenes/04/01.jpg)
 
 En nuestro caso configuramos:
 
@@ -32,14 +32,14 @@ En nuestro caso configuramos:
 
 Empezaremos por introducir los Estados desde el menú  **State-->New** o desde el botón rápido de **Add State**
 
-![Add State](./imagenes/03/02_estados.jpg)
+![Add State](./imagenes/04/02_estados.jpg)
 
 Para cada estado, configuraremos en otras cosas, el **nombre del estado**, el **código** binario que se le asigna a dicho estado, valor que asignamos a las **salidas Moore** cuando nos encontramos en dicho estado, tamaño y grosor de la línea,etc.
 
 Continuamos añadiendo las transiciones desde el menú **Transition-->New** o desde el botón rápido de **Add Transition**
 A continuación podemos ver un ejemplo de como se añaden transiciones:
 
-![Add Transition](./imagenes/03/03_transicion.gif)  
+![Add Transition](./imagenes/04/03_transicion.gif)  
 
 Con la herramienta de **selección** podemos mover los estados y las flechas de las transiciones a nuestro gusto para que quede todo ordenado.  
 
@@ -49,7 +49,7 @@ Una vez montado nuestro diagrama de estados, se puede simular desde el menú ** 
 
 Podemos ver la simulación en el siguiente fichero GIF  
 
-![Machine-->Simulate](./imagenes/03/04_Simulate.gif)  
+![Machine-->Simulate](./imagenes/04/04_Simulate.gif)  
 
 ## Exportar Diagrama a Verilog.
 
@@ -63,8 +63,8 @@ Una vez exportado, hay que editar el fichero verilog y corregir dos detalles:
 * Inicializar los registros  a cero.
 * Elmiminar punto y coma que añade de más en el primer "end" del primer bloque "always"
 
-![Corregir Exportación](./imagenes/03/05_Export.jpg)  
-![Corrección](./imagenes/03/05A_Export.jpg)
+![Corregir Exportación](./imagenes/04/05_Export.jpg)  
+![Corrección](./imagenes/04/05A_Export.jpg)
 
 Llegados aquí, habremos terminado con **Qfsm** y empezaremos a trabajar con **Icestudio.**
 
@@ -75,12 +75,12 @@ Añadiremos entradas y salidas necesarias a nuestro bloque de código teniendo a
 
 En la siguiente figura vemos como se crea el módulo:
 
-![Módulo FSM](./imagenes/03/06_Instancia.jpg)
+![Módulo FSM](./imagenes/04/06_Instancia.jpg)
 [Modulo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_04_Qfsm/FSM_Moore_04_Qfsm.ice)
 
 Con el módulo que contiene nuestra máquina de estados, creamos un ejemplo donde añadimos las entradas para los pulsadores A y B( Sincronización-debouncer y detector de flanco ) así como las salidas a los diodos D2, D1.
 
-![Ejemplo FSM](./imagenes/03/07_Ejemplo.jpg)
+![Ejemplo FSM](./imagenes/04/07_Ejemplo.jpg)
 [Ejemplo FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/FSM_moore/FSM_04_Qfsm/Ejemplo_Moore_04.ice)
 
 Conectaremos los pulsadores a los puertos de entrada configurados ( Pmod1 (A) y Pmod7 (B) en mi IceStick ) y cargaremos el ejemplo.
@@ -89,7 +89,7 @@ Conectaremos los pulsadores a los puertos de entrada configurados ( Pmod1 (A) y 
 
 En el siguiente GIF podemos ver el resultado obtenido.
 
-![Prueba FSM](./videos/03/00_moore.gif)
+![Prueba FSM](./videos/04/00_moore.gif)
 
 
 ## Resumiendo.
