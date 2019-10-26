@@ -107,3 +107,11 @@ podemos ver que:
 
 * Un truco muy común es usar como valor por defecto para **estado_siguiente** el valor 'bx  de forma que en una simulación será fácil ver que hemos olvidado una asiganción a un estado al ver que el valor del ** estado_siguiente = x **
 
+El módulo en icestudio se puede crear de forma fácil creando una caja de código y añadiendo la instancia al fichero verilog que contiene el código para luego usar ese módulo en el ejemplo completo donde ponemos en práctica el sistema fsm realizado:
+
+![instacia al módulo 01_fsm2always.v](./imagenes/03/01_instancia.jpg)
+
+![Ejemplo de uso](./imagenes/03/01_ejemplo.jpg)
+
+
+
