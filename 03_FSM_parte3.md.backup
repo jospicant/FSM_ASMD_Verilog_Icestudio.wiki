@@ -11,9 +11,7 @@ En el ejemplo que realizamos en el apartado **01_FSM** nos basamos en un modelo 
 
 Puedes revisar los detalles en: [01_FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/01_FSM)
 
-```
 Este modelo, puede presentar algún inconveniente ya que puede aparecere algún tipo de **glitch** indeseado por poder aparecer problemas de carreras en la entrada del último bloque combinacional debido a que los tiempos de propagación de los flancos de subida de todos los flip-flops no  son iguales. Vamos a presentar pues otros modelos que nos mejoren este aspecto.
-```
 
 
 ## Uso de 2 bloques always (Estilo recomendado)
@@ -242,6 +240,12 @@ Tendremos 2 bloques secuenciales con asignaciones **non-blocking <=** y un bloqu
 
 Esta estructura de tres bloques es eficiente porque la asignación de las salidas solo se realiza una vez por cada estado y son puestas en distintos bloques secuenciales always para que sean registradas. Es una estructura organizada y fácil de mantener.
 
+El código verilog quedaría como:
+
+```
+
+```
+
 Crearemos un módulo con **Icestudio** instanciado al nuevo fichero verilog creado **01_fsm3alwaysOutReg.v**:
 
 ![instacia a 01_fsm3alwaysOutReg](./imagenes/03/03_instancia3alwaysOutReg.jpg)
@@ -250,7 +254,9 @@ Y creamos el ejemplo con dicho módulo:
 
 ![Ejemplo 01_fsm3alwaysOutReg.ice](./imagenes/03/03_ejemplo3alwaysOutReg.jpg)
 
-## Uso
+## Uso de dos bloques always con salidas registradas (Estilo recomendado)
+
+
 
 
 
