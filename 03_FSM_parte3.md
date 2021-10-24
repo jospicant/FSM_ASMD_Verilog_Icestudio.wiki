@@ -215,11 +215,11 @@ endmodule
 
 En **icestudio** volvemos a crear un módulo instanciando al código verilog creado usando un único always:
 
-![instacia 01_fsm1always.v](./imagenes/03/02_instacia1always.jpg)
+[instacia 01_fsm1always.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/03_FSM/01_fsm1always.v)
 
 Y usamos dicho módulo para crear nuestra máquina fsm:
 
-
+[Ejemplo usando 1 always](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/03_FSM/01_fsm1always.ice)
 ![Ejemplo usando módulo con 1 único always](./imagenes/03/02_ejemplo1always.jpg)
 
 
