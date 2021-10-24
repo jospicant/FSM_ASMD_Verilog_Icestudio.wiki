@@ -11,7 +11,7 @@ En el ejemplo que realizamos en el apartado **01_FSM** nos basamos en un modelo 
 
 Puedes revisar los detalles en: [01_FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/01_FSM)
 
-Este modelo, puede presentar algún inconveniente ya que puede aparecere algún tipo de **glitch** indeseado por poder aparecer problemas de carreras en la entrada del último bloque combinacional debido a que los tiempos de propagación de los flancos de subida de todos los flip-flops no  son iguales. Vamos a presentar pues otros modelos que nos mejoren este aspecto.
+Este modelo, puede presentar algún inconveniente ya que puede aparecere algún tipo de **glitch** indeseado por poder **aparecer problemas de carreras en la entrada del último bloque combinacional debido a que los tiempos de propagación de los flancos de subida de todos los flip-flops no  son iguales.** Vamos a presentar pues otros modelos que nos mejoren este aspecto.
 
 
 ## Uso de 2 bloques always (Estilo recomendado)
