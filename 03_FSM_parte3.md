@@ -100,6 +100,21 @@ begin
 		
 	endcase
 end
+
+// ************************** Parte 2 *****************************************************
+// Parte secuencial, el estado_actual capturará el nuevo estado (estado_siguiente) ********
+// ****************************************************************************************
+
+always @(posedge clk or posedge reset)
+begin
+  if(reset) estado_actual<=E0;
+  else estado_actual <= estado_siguiente;
+end
+
+
+
+endmodule
+
 ```
 podemos ver que:
 
