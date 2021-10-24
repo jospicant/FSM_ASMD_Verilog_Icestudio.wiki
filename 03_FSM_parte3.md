@@ -352,9 +352,13 @@ endmodule
 
 Crearemos un módulo con **Icestudio** instanciado al nuevo fichero verilog creado **01_fsm3alwaysOutReg.v**:
 
-![instacia a 01_fsm3alwaysOutReg](./imagenes/03/03_instancia3alwaysOutReg.jpg)
+[01_fsm3alwaysOutReg.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/03_FSM/01_fsm3alwaysOutReg.v)  
+ 
+![instacia a 01_fsm3alwaysOutReg](./imagenes/03/03_instancia3alwaysOutReg.jpg)  
 
 Y creamos el ejemplo con dicho módulo:
+
+[03_ejemplo3alwaysOutReg.ice](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/03_FSM/01_fsm3alwaysOutReg.ice)  
 
 ![Ejemplo 01_fsm3alwaysOutReg.ice](./imagenes/03/03_ejemplo3alwaysOutReg.jpg)
 
