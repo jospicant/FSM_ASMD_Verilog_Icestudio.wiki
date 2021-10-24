@@ -362,7 +362,7 @@ Y creamos el ejemplo con dicho módulo:
 
 ![Ejemplo 01_fsm3alwaysOutReg.ice](./imagenes/03/03_ejemplo3alwaysOutReg.jpg)
 
-## Uso de dos bloques always con salidas registradas (Estilo recomendado)
+
 
 
 
