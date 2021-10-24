@@ -109,8 +109,10 @@ podemos ver que:
 
 El módulo en icestudio se puede crear de forma fácil creando una caja de código y añadiendo la instancia al fichero verilog que contiene el código para luego usar ese módulo en el ejemplo completo donde ponemos en práctica el sistema fsm realizado:
 
-![instacia al módulo 01_fsm2always.v](./imagenes/03/01_instancia.jpg)
+[01_fsm2always.v](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/03_FSM/01_fsm2always.v)  
+![instacia al módulo 01_fsm2always.v](./imagenes/03/01_instancia.jpg)  
 
+[01_fsm2always.ice](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/blob/master/03_FSM/01_fsm2always.ice)
 ![Ejemplo de uso](./imagenes/03/01_ejemplo.jpg)
 
 
