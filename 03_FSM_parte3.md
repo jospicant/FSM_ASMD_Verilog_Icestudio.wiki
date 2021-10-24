@@ -1,4 +1,3 @@
-
 # Ejemplos de distintos modelos FSM
 
 Vamos a intentar mostrar distintas formas de crear una máquina FSM, tomando como referencia el ejemplo de la primera parte de FSM.
@@ -136,10 +135,7 @@ reg[1:0] estado_actual=0;  // No empleo estado anterior
 
 parameter E0=0,E1=1,E2=2,E3=3;   // 4 estados posibles
 
-//*********************************  Parte 1  ****************************************************************
-//Parte combinacional formada por procedimiento  "always @( entradas y estado_actual )" **********************
-// En un único always de tipo combinacional, añadimos "las salidas" y el "cálculo del siguiente estado" ******
-//************************************************************************************************************
+//**************************************************************************************
 
 always @(posedge clk or posedge reset)
 
