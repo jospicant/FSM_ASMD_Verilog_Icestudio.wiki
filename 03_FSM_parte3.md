@@ -133,7 +133,7 @@ El módulo en icestudio se puede crear de forma fácil creando una caja de códi
 ![Ejemplo de uso](./imagenes/03/01_ejemplo.jpg)
 
 
-## Todo en un único always (Estilo no recomendado)
+## Nuestro ejemplo en un único always (Estilo no recomendado para grandes FSM)
 
 Se podría caer en la tentación de querer realizar todo el código usando un único always secuencial donde incluimos incluimos todo.
 
