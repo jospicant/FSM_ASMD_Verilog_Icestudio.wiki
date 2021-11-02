@@ -34,7 +34,7 @@ Tomando la siguiente máquina de estados, vamos a mostrar las distintas formas d
 
 En este ejemplo se define una  máquina de 4 estados con una señal asíncrona de reset (a nivel bajo) **rst_n**, una señal de reloj **clk**, dos señales de entrada **go** y **ws (wait state)**  y dos señales de salida **rd (read)** y **ds (done strobe)**. Si no se indica, por defecto, rd=0 y ds=0.
 
-## Estilo A. Usando dos bloques always con salidas combinacionales (BUEN ESTILO)
+## Estilo A. Usando estilo de dos bloques always con salidas combinacionales (BUEN ESTILO)
 
 En la siguiente figura podemos ver un diagrama de bloques Moore:
 
@@ -44,8 +44,8 @@ Vemos que tenemos dos bloques  combinacionales y uno secuencial.
 
 Una de las posibles formas de codificar la máquina de estados es usar solo dos bloques always:
 
-* Un always secuencial (captura el estado siguiente y lo transforma en el estado actual)
-* Un always en el cual se unen los dos bloques combinacionales (cálculo del estado lógico y cálculo de las salidas).
+* Un **always secuencial**(captura el estado siguiente y lo transforma en el estado actual)
+* Un **always** en el cual **se unen los dos bloques combinacionales** (cálculo del estado lógico y cálculo de las salidas).
 
 El módulo en verilog para codificar dicha máquina de estados sería:  
 
