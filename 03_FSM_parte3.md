@@ -249,10 +249,10 @@ Una buena opción a la hora de crear una máquina fsm, es emplear 3 bloques alwa
 
 ![Esquema 3 always con salidas registradas](./imagenes/03/03_esquema3alwaysOutReg.jpg)
 
-Tendremos 2 bloques secuenciales con asignaciones **non-blocking <=** y un bloque combinacional con asignaciones **blocking =** 
-* Hay un bloque combinacional que se encarga de calcular **estado_siguiente** en función del **estado_actual y entradas actuales**
-* Hay un bloque secuencial que únicamente se encarga de actualizar el **estado_actual** a partir del **estado_siguiente** calculado en el bloque comentado anterioremente.
-* Hay un tecer bloque secuencial que se encarga de calcular el valor que toman las salidas en **función del estado_siguiente** y además estas son registradas.
+Tendremos **2 bloques secuenciales** con asignaciones **non-blocking <=** y **un bloque combinacional** con asignaciones **blocking =** 
+* Hay un **bloque combinacional** que se encarga de calcular **estado_siguiente** en función del **estado_actual y entradas actuales**
+* Hay un **bloque secuencial** que únicamente se encarga de actualizar el **estado_actual** a partir del **estado_siguiente** calculado en el bloque comentado anterioremente.
+* Hay un tercer **bloque secuencial** que se encarga de calcular el valor que toman las salidas en **función del estado_siguiente** y además estas son registradas.
 
 Esta estructura de tres bloques es eficiente porque la asignación de las salidas solo se realiza una vez por cada estado y son puestas en distintos bloques secuenciales always para que sean registradas. Es una estructura organizada y fácil de mantener.
 
