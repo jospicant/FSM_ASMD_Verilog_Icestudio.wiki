@@ -20,6 +20,9 @@
    * Una **CAJA DE ESTADO**.
    * Una **CAJA DE DECISIÓN**.
    * Una **CAJA CONDICIONAL**.
+
+* Las tres cajas del bloque se procesan en **un ciclo de reloj** y representan **un estado**
+
  
 
 
