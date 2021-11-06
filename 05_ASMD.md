@@ -23,13 +23,24 @@
 
 * Las tres cajas del bloque se procesan en **un ciclo de reloj** y representan **un estado** como ya habíamos mencionado.
 
-## CAJA DE ESTADO
+## CAJA DE ESTADO.
 
 * La caja de estado se representa como ** un rectángulo** formado por:
    * **Nombre del estado**
    * Señales de salida **Moore** (salidas en función del estado en el que te encuentras).
    * **Operaciones con registros** sin condición ( se realizan nada más que por el hecho de estar en dicho estado, no están sometidas a ninguna condición)
    * en la parte exterior, en una esquina se puede poner el **código binario** con el cual se representa el **estado** en el que estamos.
+
+## CAJA DE DECISIÓN.
+
+* Se representan con un **rombo** donde dentro se indica la señal de entrada, variable, etc sobre la cual se establece una condición determinada donde en función de dicha condición se establecerá el camino hacia donde discurre el sistema. Tendremos dos posibles caminos, **TRUE o FALSE**, se pueden encadenar distintas cajas de decisión.
+
+## CAJA CONDICIONAL
+
+* Se representa como un **rectángulo con los bordes redondeados** donde en su interior se muestra:
+  * **Señales de salida Mealy** donde las salidas son función de las entradas (condición)  y el estado donde se encuentra.
+  * **Operaciones de registros condicionadas** a dicha condición de entrada.
+
 
 
  
