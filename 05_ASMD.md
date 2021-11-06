@@ -123,18 +123,32 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 
 ## bloque ASMD S0  
 
-* En el **estado S0**, **RESET_N se pondrá a 1** provocando reset del contador N, indicamos ese reseteo del contador del Datapath con la **anotación N <= 0**.  
+* En la **caja de estado S0**, **RESET_N se pondrá a 1** provocando reset del contador N, indicamos ese reseteo del contador del Datapath con la **anotación N <= 0**.  
 * Cuando se pulsa el **botón de Start** el sistema cambiará al **estado S1**.
+* En un ciclo de reloj se examinará la señal Start por lo cual para que pueda ser capturada con garantías dicha señal que viene de un pulsador debe sincronizarse con el reloj del sistema así como aplicarle una antirrebote ya que es una señal asíncrona que puede ocurrir en cualquier momento.
 
 ## bloque ASMD S1
 
-* En el **estado S1** la señal **INICIA_T1 se pone a 1** para arrancar el temporizador T1, indicamos dicha acción del temporizador del Datapath con la anotación **arranca_T1**, tenemos una **caja de decisión** para saber si el temporizador ha finalizado para ello observamos la señal de entrada **FIN_T1** mientras **FIN_T1 =0** seguiremos en el estado **S1** y cuando **FIN_T1 = 1** aplicaremos la señal Mealy de salida **LOAD_DATO = 1** para **capturar** el valor del multiplexor en el **Registro** (indicamos la acción del Datapath con **q<= OUT_MUX**) y cambiar al estado **S2**.
+* En la caja de **estado S1** la señal **INICIA_T1 se pone a 1** para arrancar el temporizador T1, indicamos dicha acción del temporizador del Datapath con la anotación **arranca_T1**, tenemos una **caja de decisión** para saber si el temporizador ha finalizado para ello observamos la señal de entrada **FIN_T1** mientras **FIN_T1 =0** seguiremos en el estado **S1** y cuando **FIN_T1 = 1** aplicaremos la señal Mealy de salida **LOAD_DATO = 1** para **capturar** el valor del multiplexor en el **Registro** (indicamos la acción del Datapath con **q<= OUT_MUX**) y cambiar al estado **S2**.
+* En **un mismo ciclo de reloj** se examinará la señal FIN_T1 y se ejecutará la señal LOAD_DATO = 1, la señal FIN_T1 viene del Datapath cuyas señales se suponen sincronizadas con el reloj del sistema, igualmente, nuestra señal generada LOAD_DATO está sincronizada con el reloj del sistema.
 
 ## bloque ASMD S2
 
-* En el **estado S2** no tenemos ninguna señal Moore a realizar ni señales de interacción con el Datapath, seguimos con una **caja de decisión** donde valoramos si el valor del contador es mayor o igual a 4 **N >= 4**, en caso de ser cierto, se aplicará una señal Mealy **RESET_N=1** ( se indica la interacción con el Datapath con **N < = 0** ) y volvemos al **estado S0**. Si **N < 4** aplicamos la señal de Mealy **TX_DATO = 1** para indicar al módulo serie del Datapath que inicie la transmisión serie del dato que tiene a su entrada ( indicamos la acción con el Datapath con la anotació **"inicia Tx Serie"**) y cambiamos al siguiente bloque ASMD ( **estado S3**).
+* En la caja de estado **estado S2** no tenemos ninguna señal Moore a realizar ni señales de interacción con el Datapath, seguimos con una **caja de decisión** donde valoramos si el valor del contador es mayor o igual a 4 **N >= 4**, en caso de ser cierto, se aplicará una señal Mealy **RESET_N=1** ( se indica la interacción con el Datapath con **N < = 0** ) y volvemos al **estado S0**. Si **N < 4** aplicamos la señal de Mealy **TX_DATO = 1** para indicar al módulo serie del Datapath que inicie la transmisión serie del dato que tiene a su entrada ( indicamos la acción con el Datapath con la anotación **"inicia Tx Serie"**) y cambiamos al siguiente bloque ASMD ( **estado S3**).
+* En un **mismo ciclo de reloj** se realiza el chequeo de N >=4 y la emisión de la señal RESET_N=1 o TX_DATO=1.
 
 ## bloque ASMD S3
+
+* En la caja de **estado S3** no tenemos ninguna acción y pasamos a la **caja de decisión** donde observamos si la transmisión del dato serie ha terminado **¿ DATO_TX=1 ?**, mientras no haya terminado la transmisión serie del dato nos mantendremos en el estado S3 y en caso contrario pasaremos a la caja condicional donde aplicaremos la señal **INC_N = 1** para indicar al contador que se incremente en uno su valor ( la acción que se produce en el Datapath la indicamos con la anotación **N <= N + 1**) y volveremos al estado **S1** para continuar con la trasmisión del resto de datos.
+* En **un mismo ciclo de reloj** se valora si el dato ha terminado de transmitirse ( ¿ DATO_TX = 1 ?) y el incremento del contador INC_N=1 ( cuando se cumpla la caja de decisión ).
+
+---
+
+## Del ASMD Chart a un FSMD 
+
+* Podemos convertir el ASMD Chart en un FSM o FSMD ( añadiendo anotaciones de las acciones que realiza el Datapath ) ya que **cada bloque ASMD equivale a un estado**, las señales dentro de la **caja de estado** se corresponden con ***señales Moore** y las **cajas de decisión** corresponden con la señal que inicia la transición **(arco de la transición)** y la señal de la **caja condicional** con la **señal Mealy** que se añade como salida Mealy en el arco de transición del gráfico de una máquina de estados FSM.
+
+* En la siguiente figura podemos ver la conversión a FSMD
 
 
 
