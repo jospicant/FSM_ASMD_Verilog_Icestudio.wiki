@@ -11,6 +11,8 @@
 ![Sistema Digital](./imagenes/05/A.jpg)  
 ![Sistema Digital](./imagenes/05/A1.png)   
 
+* Un ASMD chart estará formado por un ASM chart normal donde además se indica **información del Datapath**  
+  *  **ASMD chart = ASM chart + relación con DATAPATH**
 
 
-* Un ASMD chart estará formado por un ASM chart normal donde además se indica **información del Datapath**.
+* Un **ASMD chart** está formado distintos bloques **"ASMD block"** donde cada bloque equivale a un estado de una máquina de estados, cada bloque se ejecuta en un ciclo de reloj del sistema
