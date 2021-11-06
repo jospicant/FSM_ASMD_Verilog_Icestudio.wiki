@@ -40,7 +40,9 @@
 * Se representa como un **rectángulo con los bordes redondeados** donde en su interior se muestra:
   * **Señales de salida Mealy** donde las salidas son función de las entradas (condición)  y el estado donde se encuentra.
   * **Operaciones de registros condicionadas** a dicha condición de entrada.
+---
 
+**Las operaciones que se producen en el Datapath** no pertenecen al controlador propiamente dicho ( máquina de estado ) por lo cual no se indican dentro de ninguna de las cajas del bloque ASMD pero si **se indican a lo largo del camino fuera de las cajas** para establecer visualmente una **relación** con los **elementos de un Datapath**.
 
 
  
