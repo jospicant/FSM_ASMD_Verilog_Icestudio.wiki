@@ -43,7 +43,14 @@
   * **Operaciones de registros condicionadas** a dicha condición de entrada.
 ---
 
-**Las operaciones que se producen en el Datapath** no pertenecen al controlador propiamente dicho ( máquina de estado ) por lo cual no se indican dentro de ninguna de las cajas del bloque ASMD pero si **se indican a lo largo del camino fuera de las cajas** para establecer visualmente una **relación** con los **elementos de un Datapath**.
+**Las operaciones que se producen en el Datapath** no pertenecen al controlador propiamente dicho ( máquina de estado ) por lo cual no se indican dentro de ninguna de las cajas del bloque ASMD pero si **se indican a lo largo del camino fuera de las cajas** para establecer visualmente una **relación** con los **elementos de un Datapath**.  
+
+* **Las señales que gobiernan** las operaciones que se realizan en **el Datapath** si pertenecen al controlador y se incluyen bien en la **caja de estado** si son señales **Moore** o en la **caja condicional** si son señales **Mealy**.
+
+* En un ASMD chart **las operaciones con los registros** se ejecutan todas a la vez **( concurrentes ) al final de cada bloque ASMD** y en un ciclo de reloj por bloque ASMD.
+
+
+
 
 
  
