@@ -9,7 +9,7 @@
 * Podemos ver un esquema gráfico de lo que sería un sistema digital en las siguientes figuras:  
 
 ![Sistema Digital](./imagenes/05/A.jpg)  
-![Sistema Digital](./imagenes/05/B1.jpg)   
+![Sistema Digital](./imagenes/05/A1.png)   
 
 
 
