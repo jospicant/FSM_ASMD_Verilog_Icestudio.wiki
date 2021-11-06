@@ -1,0 +1,8 @@
+# Algorithmic State Machine Datapath.
+
+* Podemos ver un **SISTEMA DIGITAL** como un conjunto formado por un **DATAPATH** y una **UNIDAD DE CONTROL (FSM)**, la unidad de control estará formada por una máquina de estados que puede **recibir señales DIGITALES EXTERNAS** como pulsadores, distintos tipos de sensores, encoders, etc. Estas señales externas **no estarán sincronizadas** con el reloj del sistema digital por lo que por lo normal se deberán de pasar por un sincronizador ( dos biestables D en serie ) y en muchas ocasiones ( pulsadores mecánicos ) se deberá emplear un circuito "anti-rebotes". Por otra parte, la unidad de control gestionará el envío de las **señales de control** hacia el **Datapath** y recibirá las **señales de respuesta** enviadas por el Datapath a la unidad de control.
+
+* Pero, **¿ Qué es el DATAPATH ?**. Podemos decir que el datapath estará formado por **distintos componentes digitales** que se pueden controlar en su conjunto para realizar unas tareas concretas, fluyendo datos a través del sistema digital, estaría formado pues por componentes como, **contadores, temporizadores, registros de desplazamiento, registros de carga, memorias, transmisores serie, otras máquinas de estado...** El Datapath puede **recibir datos de entrada** que se cargarán al sistema digital, y generará **datos de salida**.   
+
+* Para que todo el **conjunto digital** funcione en sincronía la unidad de control será la encargada de gobernar el ritmo de trabajo **enviando las señales de control necesarias cuando se requieran**, para ello **recibirá las señales de respuesta del datapath** que le ofrecerán la información que necesita la unidad de control para gestionar el datapath.
+
