@@ -49,6 +49,8 @@
 
 * En un ASMD chart **las operaciones con los registros** se ejecutan todas a la vez **( concurrentes ) al final de cada bloque ASMD** y en un ciclo de reloj por bloque ASMD.
 
+* En un ASMD chart se asocia una **transición de estado** con las **operaciones que se realizan en el DATAPATH** y las **señales** que disparan dichas operaciones. 
+
 
 
 
