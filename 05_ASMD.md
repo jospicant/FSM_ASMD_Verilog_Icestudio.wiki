@@ -7,5 +7,7 @@
 * Para que todo el **conjunto digital** funcione en sincronía la unidad de control será la encargada de gobernar el ritmo de trabajo **enviando las señales de control necesarias cuando se requieran**, para ello **recibirá las señales de respuesta del datapath** que le ofrecerán la información que necesita la unidad de control para gestionar el datapath.  
 
 
+![Sistema Digital](./imagenes/05/A.jpg)  
+
 
 * Un ASMD chart estará formado por un ASM chart normal donde además se indica **información del Datapath**.
