@@ -222,7 +222,7 @@ end
 
 ## Ficheros Icestudio
 
-* Podemos descargar el módulo y el ejemplo completo en los siguientes enlaces:
+* Podemos descargar el módulo y el ejemplo completo en el siguiente enlace:
 
 [Módulo](./imagenes/05/Mi_ASMD.ice)  
 [Ejemplo completo](./imagenes/05/Ex_Mi_ASMD.ice)  
