@@ -119,6 +119,29 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 
 ![ASMD Chart](./imagenes/05/C2.jpg)  
 
+* El ASMD chart está formado por 4 bloques ASMD  ( 4 estados )
+
+## bloque ASMD S0  
+
+* En el **estado S0**, **RESET_N se pondrá a 1** provocando reset del contador N, indicamos ese reseteo del contador del Datapath con la **anotación N <= 0**.  
+* Cuando se pulsa el **botón de Start** el sistema cambiará al **estado S1**.
+
+## bloque ASMD S1
+
+* En el **estado S1** la señal **INICIA_T1 se pone a 1** para arrancar el temporizador T1, indicamos dicha acción del temporizador del Datapath con la anotación **arranca_T1**, tenemos una **caja de decisión** para saber si el temporizador ha finalizado para ello observamos la señal de entrada **FIN_T1** mientras **FIN_T1 =0** seguiremos en el estado **S1** y cuando **FIN_T1 = 1** aplicaremos la señal Mealy de salida **LOAD_DATO = 1** para **capturar** el valor del multiplexor en el **Registro** (indicamos la acción del Datapath con **q<= OUT_MUX**) y cambiar al estado **S2**.
+
+## bloque ASMD S2
+
+* En el **estado S2** no tenemos ninguna señal Moore a realizar ni señales de interacción con el Datapath, seguimos con una **caja de decisión** donde valoramos si el valor del contador es mayor o igual a 4 **N >= 4**, en caso de ser cierto, se aplicará una señal Mealy **RESET_N=1** ( se indica la interacción con el Datapath con **N < = 0** ) y volvemos al **estado S0**. Si **N < 4** aplicamos la señal de Mealy **TX_DATO = 1** para indicar al módulo serie del Datapath que inicie la transmisión serie del dato que tiene a su entrada ( indicamos la acción con el Datapath con la anotació **"inicia Tx Serie"**) y cambiamos al siguiente bloque ASMD ( **estado S3**).
+
+## bloque ASMD S3
+
+
+
+
+
+
+
 
 
 
