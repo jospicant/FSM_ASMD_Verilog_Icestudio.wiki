@@ -8,8 +8,11 @@
 
 * Podemos ver un esquema gráfico de lo que sería un sistema digital en las siguientes figuras:  
 
-![Sistema Digital](./imagenes/05/A.jpg)  
+![Sistema Digital](./imagenes/05/A.jpg)   
+
+
 ![Sistema Digital](./imagenes/05/A1.png)   
+
 
 * Un ASMD chart estará formado por un ASM chart normal donde además se indica **información del Datapath**  
   *  **ASMD chart = ASM chart + relación con DATAPATH**
