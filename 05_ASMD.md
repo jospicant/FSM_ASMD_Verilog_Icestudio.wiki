@@ -148,7 +148,9 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 
 * Podemos convertir el ASMD Chart en un FSM o FSMD ( añadiendo anotaciones de las acciones que realiza el Datapath ) ya que **cada bloque ASMD equivale a un estado**, las señales dentro de la **caja de estado** se corresponden con ***señales Moore** y las **cajas de decisión** corresponden con la señal que inicia la transición **(arco de la transición)** y la señal de la **caja condicional** con la **señal Mealy** que se añade como salida Mealy en el arco de transición del gráfico de una máquina de estados FSM.
 
-* En la siguiente figura podemos ver la conversión a FSMD
+* En la siguiente figura podemos ver la conversión a FSMD:   
+
+![ASMD_FSMD](./imagenes/05/D1.jpg)
 
 
 
