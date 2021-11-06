@@ -224,8 +224,8 @@ end
 
 * Podemos descargar el módulo y el ejemplo completo en los siguientes enlaces:
 
-[Módulo](./imagenes/05/Mi_ASMD.ice)
-[Ejemplo completo](./imagenes/05/Ex_Mi_ASMD.ice)
+[Módulo](./imagenes/05/Mi_ASMD.ice)  
+[Ejemplo completo](./imagenes/05/Ex_Mi_ASMD.ice)  
 
 
 
