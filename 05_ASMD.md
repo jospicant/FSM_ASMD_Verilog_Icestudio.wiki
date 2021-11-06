@@ -76,6 +76,20 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 
 * Después de una **caja condicional podría** volver a **incluirse otra caja de decisión y otras cajas condición** y así sucesivamente pero siempre hay que **tener en cuenta la relación temporal de las operaciones que se incluyen en un bloque ASMD** ya que todas las operaciones que están dentro del mismo bloque ASMD se producirán en el **mismo ciclo de reloj**, habrá que por lo tanto tenerlo en cuenta para saber si esto es lo que queremos o queremos que se realicen en otro estado por lo tanto, en el siguiente ciclo de reloj.
 
+## EJEMPLO ASMD.
+
+* Vamos a mostrar un pequeño ejemplo con fin didáctico para mostrar el desarrollo de un sistema digital.  
+
+* Queremos realizar un sistema digital que realice lo siguiente:
+  * Queremos que al pulsar el **botón "start"** se transmitan cada 4 segundos por un puerto serie 4 datos, el 1,2,3 y cambio de línea ( \n ) y una vez terminado el último envío no se repita hasta que no se vuelva a pulsar el botón inicio.
+* Si se pulsa el **botón reset** volvemos al estado inicial.
+* Para conseguir esto, disponemos de un Datapath formado por:
+  * Un **Contador** que se encargará de gobernar un **Multiplexor** por el cual entrará el dato adecuado a transmitir.
+  * Un **registro de 8 bits** sobre el cual se cargará el dato correcto para transmitir por el puerto serie
+  * Un módulo **transmisor serie** encargado de transmitir el dato por el puerto serie cuando este este disponible.
+
+
+
 
 
 
