@@ -105,6 +105,15 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
    * **LOAD_DATO**. Para cargar el valor del multiplexor en un registro.
    * **TX_DATO**. Para indicar al módulo transmisor que debe transmitir el dato que tiene a su entrada.
 
+* Podemos ver un esquema gráfico del **Datapath** y **controlador** en la siguiente figura:  
+
+![Esquema](./imagenes/05/Ejemplo.png)
+
+* Podemos ver el resumen de las señales que tendrá nuestro controlador en la siguiente figura:  
+
+![Controlador](./imagenes/05/Mi_ASMD_01.png)  
+ 
+
 
 
 
