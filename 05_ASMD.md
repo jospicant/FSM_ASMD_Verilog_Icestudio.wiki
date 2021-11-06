@@ -21,7 +21,16 @@
    * Una **CAJA DE DECISIÓN**.
    * Una **CAJA CONDICIONAL**.
 
-* Las tres cajas del bloque se procesan en **un ciclo de reloj** y representan **un estado**
+* Las tres cajas del bloque se procesan en **un ciclo de reloj** y representan **un estado** como ya habíamos mencionado.
+
+## CAJA DE ESTADO
+
+* La caja de estado se representa como ** un rectángulo** formado por:
+   * **Nombre del estado**
+   * Señales de salida **Moore** (salidas en función del estado en el que te encuentras).
+   * **Operaciones con registros** sin condición ( se realizan nada más que por el hecho de estar en dicho estado, no están sometidas a ninguna condición)
+   * en la parte exterior, en una esquina se puede poner el **código binario** con el cual se representa el **estado** en el que estamos.
+
 
  
 
