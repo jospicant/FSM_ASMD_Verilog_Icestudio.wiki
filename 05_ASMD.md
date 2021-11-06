@@ -112,6 +112,16 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 * Podemos ver el resumen de las señales que tendrá nuestro controlador en la siguiente figura:  
 
 ![Controlador](./imagenes/05/Mi_ASMD_01.png)  
+
+## ASMD Chart
+
+* Para nuestro ejemplo construiremos el siguiente ASMD chart:
+
+![ASMD Chart](./imagenes/05/C2.jpg)  
+
+
+
+
  
 
 
