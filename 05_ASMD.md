@@ -152,7 +152,80 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 
 ![ASMD_FSMD](./imagenes/05/D1.jpg)
 
+## CREACIÓN DEL CONTROLADOR
 
+* Una vez creado nuestro ASMD Chart o FSMD podemos desarrollar un módulo del controlador definiendo las señales de entrada/salidas correspondientes y creando nuestra máquina de estados usando cualquiera de los modelos recomendados en los apartados anteriores.  
+* En este caso vamos a realizar **el controlador** usando el modelo donde la máquina se creaba usando un **always secuencial** en el cual se asignaba al estado actual el estado siguiente y otro **always combinacional** donde se calcula el **estado siguiente** en función (estado actual y valor de las entradas) y a la vez se controlan las señales de salida.
+
+* El módulo a crear sería como el de la figura siguiente:
+
+![Mi_maquina](./imagenes/05/Mi_ASMD_01.png)
+
+* El código verilog sería:
+
+~~~
+parameter [1:0] S0=0,S1=1,S2=2,S3=3;
+
+reg INICIA_T1=0,RESET_N=0,INC_N=0, LOAD_DATO=0,TX_DATO=0;
+
+reg [1:0]  estadoActual=0, estadoNext=0;
+
+// bloque secuencial. Capturar estado Actual
+always @(posedge clk or posedge reset)
+if(reset) estadoActual <= S0;
+else estadoActual <= estadoNext;
+
+// Bloque combinacional. Calculamos estado siguiente y valor de las
+// salidas en función de las entradas y del estado.
+always @(*)  // * para todas
+begin
+  //valores por defecto
+  INICIA_T1    = 0;
+  RESET_N      = 0;
+  INC_N        = 0;
+  LOAD_DATO    = 0;
+  TX_DATO      = 0;
+  estadoNext   = 'bx; //Depuración
+  
+  case(estadoActual)
+     S0:begin                                   RESET_N=1;
+        if(START)         estadoNext = S1;
+        else              estadoNext = S0;
+        end
+     S1:begin
+                                                INICIA_T1 = 1'b1;
+        if(FIN_T1) begin                        LOAD_DATO = 1'b1;
+                          estadoNext = S2; end
+        else              estadoNext = S1;
+        end
+     S2:begin
+        if (n >= 4) begin                         RESET_N = 1'b1;
+                          estadoNext = S0; end
+        else begin                                TX_DATO = 1'b1;
+                          estadoNext = S3; end
+        end                  
+     S3: if(DATO_TX)      estadoNext = S3;
+         else begin                               INC_N   = 1'b1;
+                          estadoNext = S1; end
+     default:             estadoNext = S0;
+   endcase
+end
+~~~
+
+* En Icestudio quedaría un módulo como el siguiente:
+
+![Módulo](./imagenes/05/Mi_ASMD.png)
+
+* Y el resultado final en Icestudio sería:
+
+![Ejemplo](./imagenes/05/Ejemplo.png)
+
+## Ficheros Icestudio
+
+* Podemos descargar el módulo y el ejemplo completo en el siguiente enlace:
+
+[Módulo](./imagenes/05/Mi_ASMD.ice)  
+[Ejemplo completo](./imagenes/05/Ex_Mi_ASMD.ice)  
 
 
 
