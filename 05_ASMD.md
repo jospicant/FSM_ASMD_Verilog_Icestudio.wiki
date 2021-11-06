@@ -41,6 +41,7 @@
 * Se representa como un **rectángulo con los bordes redondeados** donde en su interior se muestra:
   * **Señales de salida Mealy** donde las salidas son función de las entradas (condición)  y el estado donde se encuentra.
   * **Operaciones de registros condicionadas** a dicha condición de entrada.
+
 ---
 
 **Las operaciones que se producen en el Datapath** no pertenecen al controlador propiamente dicho ( máquina de estado ) por lo cual no se indican dentro de ninguna de las cajas del bloque ASMD pero si **se indican a lo largo del camino fuera de las cajas** para establecer visualmente una **relación** con los **elementos de un Datapath**.  
@@ -50,6 +51,28 @@
 * En un ASMD chart **las operaciones con los registros** se ejecutan todas a la vez **( concurrentes ) al final de cada bloque ASMD** y en un ciclo de reloj por bloque ASMD.
 
 * En un ASMD chart se asocia una **transición de estado** con las **operaciones que se realizan en el DATAPATH** y las **señales** que disparan dichas operaciones. 
+
+## CREAR ASMD chart  
+
+Vamos a indicar alguna pauta para crear un ASMD chart.
+
+* Partimos de un **ASM chart** (Algoritmo de máquina de estados tradicional) con los **estados** y **señales que causan la transición** de un estado a otro.  
+
+* Se **anotan en los bordes** de las distintas **cajas ( de estado/decisión/condicional)** las **operaciones** que se producirían en el **Datapath**.  
+
+* **Se añaden a las cajas** que correspondan **(estado/condicional)** las **señales de control** que gobernarán el **Datapath**.  
+
+* No se incluyen todas las señales de control, **solo se añaden las señales que sufrirán un cambio**.  
+
+* Se **omite el reset** ( asíncrono para todo el sistema ).  
+
+* Un bloque ASMD se trata como una unidad donde todo se produce en un ciclo de reloj, todas las operaciones en el flanco positivo/negativo del reloj.  
+
+* Después de una **caja condicional podría** volver a **incluirse otra caja de decisión y otras cajas condición** y así sucesivamente pero siempre hay que **tener en cuenta la relación temporal de las operaciones que se incluyen en un bloque ASMD** ya que todas las operaciones que están dentro del mismo bloque ASMD se producirán en el **mismo ciclo de reloj**, habrá que por lo tanto tenerlo en cuenta para saber si esto es lo que queremos o queremos que se realicen en otro estado por lo tanto, en el siguiente ciclo de reloj.
+
+
+
+
 
 
 
