@@ -53,6 +53,11 @@
 
 * En un ASMD chart se asocia una **transición de estado** con las **operaciones que se realizan en el DATAPATH** y las **señales** que disparan dichas operaciones. 
 
+* En la siguiente figura vemos las partes que formaría un bloque ASMD dentro de un ASMD chart:  
+
+
+![Bloque ASMD](./imagenes/05/B2.jpg)   
+
 ## CREAR ASMD chart  
 
 Vamos a indicar alguna pauta para crear un ASMD chart.
