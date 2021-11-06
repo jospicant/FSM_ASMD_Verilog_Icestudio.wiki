@@ -83,10 +83,29 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 * Queremos realizar un sistema digital que realice lo siguiente:
   * Queremos que al pulsar el **botón "start"** se transmitan cada 4 segundos por un puerto serie 4 datos, el 1,2,3 y cambio de línea ( \n ) y una vez terminado el último envío no se repita hasta que no se vuelva a pulsar el botón inicio.
 * Si se pulsa el **botón reset** volvemos al estado inicial.
-* Para conseguir esto, disponemos de un Datapath formado por:
+* Para conseguir esto, disponemos de un **DATAPATH** formado por:
   * Un **Contador** que se encargará de gobernar un **Multiplexor** por el cual entrará el dato adecuado a transmitir.
   * Un **registro de 8 bits** sobre el cual se cargará el dato correcto para transmitir por el puerto serie
   * Un módulo **transmisor serie** encargado de transmitir el dato por el puerto serie cuando este este disponible.
+  * Un temporizador que se encargará de controlar los 4 segundos que se desean de espera entre dato y dato.
+
+* Con dicho **DATAPATH** y con los requisitos a cumplir, tendremos que realizar una máquina de estado que controle toda la comunicación ordenada con el Datapath.
+
+* El **controlador**  tendrá como **entradas**:  
+   * **n[2:0]**.Valor del **contador** que controla el Multiplexor.
+   * **FIN_T1**. Comunicará al **controlador** que el temporizador T1 ha terminado.  
+   * **START**. para recibir las señal de arranque del circuito digital.  
+   * **reset**. Nos permitirá llevar el sistema al estado inicial  
+   * **clk**. reloj del sistema.  
+ 
+* Como **salidas** tendremos:   
+   * **INICIA_T1**. Para indicar al temporizador T1 que inicie la cuenta de los 4 segundos.
+   * **RESET_N**. Para poder resetear el contador que gobierna el multiplexor.
+   * **INC_N**. Para incrementar el contador.
+   * **LOAD_DATO**. Para cargar el valor del multiplexor en un registro.
+   * **TX_DATO**. Para indicar al módulo transmisor que debe transmitir el dato que tiene a su entrada.
+
+
 
 
 
