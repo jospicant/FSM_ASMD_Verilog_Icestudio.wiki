@@ -74,7 +74,7 @@ Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la sigui
 
 * Si estamos en el estado E3 y las entradas A B están a 0 1  el siguiente estado al que pasaríamos sería el estado E0 y el valor de las salidas Led1 Led2 sería 0 0.
 
-### Estructura de una máquina de estados.
+### ESTILO A. Estructura de una máquina de estados.
 
 Como vemos en la siguiente figura, una máquina de estados la podemos dividir en 3 partes:
 
