@@ -1,4 +1,4 @@
-# Ejemplos de distintos modelos FSM
+## Nuestro ejemplo inicial usando distintos estilos.
 
 Vamos a intentar mostrar distintas formas de crear una máquina FSM, tomando como referencia el ejemplo de la primera parte de FSM.
 
@@ -133,7 +133,7 @@ El módulo en icestudio se puede crear de forma fácil creando una caja de códi
 ![Ejemplo de uso](./imagenes/03/01_ejemplo.jpg)
 
 
-## Nuestro ejemplo en un único always (Estilo no recomendado para grandes FSM)
+## ESTILO B. Nuestro ejemplo en un único always (Estilo no recomendado para grandes FSM)
 
 Se podría caer en la tentación de querer realizar todo el código usando un único always secuencial donde incluimos incluimos todo.
 
@@ -243,7 +243,7 @@ Y usamos dicho módulo para crear nuestra máquina fsm:
 ![Ejemplo usando módulo con 1 único always](./imagenes/03/02_ejemplo1always.jpg)
 
 
-## Uso de tres bloques always con las salidas registradas (Estilo recomendado)
+## ESTILO C. Uso de tres bloques always con las salidas registradas (Estilo recomendado)
 
 Una buena opción a la hora de crear una máquina fsm, es emplear 3 bloques always implementando las salidas registradas.
 
