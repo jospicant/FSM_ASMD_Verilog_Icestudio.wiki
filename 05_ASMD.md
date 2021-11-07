@@ -235,6 +235,7 @@ end
 
 * el **dato \n (cambio de línea)** no se muestra en el *Scriptcomunicator** pero si se ve que el número de bytes recibido aumenta.
 
+* Este sería un ejemplo básico donde se ha empleado el uso de un ASMD chart para crear un **controlador** digital y como vemos el resultado ha sido correcto y hemos podido establecer una metodología en la cual apoyarnos para desarrollar nuestros propios controladores digitales.
 
 
 
