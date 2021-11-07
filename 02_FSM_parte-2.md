@@ -34,7 +34,7 @@ Tomando la siguiente máquina de estados, vamos a mostrar las distintas formas d
 
 En este ejemplo se define una  máquina de 4 estados con una señal asíncrona de reset (a nivel bajo) **rst_n**, una señal de reloj **clk**, dos señales de entrada **go** y **ws (wait state)**  y dos señales de salida **rd (read)** y **ds (done strobe)**. Si no se indica, por defecto, rd=0 y ds=0.
 
-## Estilo A. Usando estilo de dos bloques always con salidas combinacionales (BUEN ESTILO)
+## Estilo B. Usando estilo de dos bloques always con salidas combinacionales (BUEN ESTILO)
 
 En la siguiente figura podemos ver un diagrama de bloques Moore:
 
@@ -109,7 +109,7 @@ Obtendremos:
 pinchando sobre las varilables de entrada podremos ver el resultado que se obtiene en la salidas.
 Si nos colocamos con el ratón sobre alguno de los cables como por ejemplo el de **state** nos irá apareciendo en binario el valor del estado actual. Por otra parte nos muestra la síntesis realizada con **Yosis**.
 
-## Estilo A en Icestudio.
+## Estilo B en Icestudio.
 
 Podemos crear un módulo en **Icestudio** añadiendo el código en un bloque de código de Icestudio y  así obtener un módulo que estará formado por la máquina de estados deseada.
 
