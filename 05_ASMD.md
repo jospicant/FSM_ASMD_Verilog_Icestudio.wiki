@@ -155,7 +155,7 @@ Vamos a indicar alguna pauta para crear un ASMD chart.
 ## CREACIÓN DEL CONTROLADOR
 
 * Una vez creado nuestro ASMD Chart o FSMD podemos desarrollar un módulo del controlador definiendo las señales de entrada/salidas correspondientes y creando nuestra máquina de estados usando cualquiera de los modelos recomendados en los apartados anteriores.  
-* En este caso vamos a realizar **el controlador** usando el modelo donde la máquina se creaba usando un **always secuencial** en el cual se asignaba al estado actual el estado siguiente y otro **always combinacional** donde se calcula el **estado siguiente** en función (estado actual y valor de las entradas) y a la vez se controlan las señales de salida.
+* En este caso vamos a realizar **el controlador** usando el **ESTILO B** donde la máquina se creaba usando un **always secuencial** en el cual se asignaba al estado actual el estado siguiente y otro **always combinacional** donde se calcula el **estado siguiente** en función (estado actual y valor de las entradas) y a la vez se controlan las señales de salida.
 
 * El módulo a crear sería como el de la figura siguiente:
 
