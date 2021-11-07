@@ -13,7 +13,7 @@ Puedes revisar los detalles en: [01_FSM](https://github.com/jospicant/FSM_ASMD_V
 Este modelo, puede presentar algún inconveniente ya que puede aparecere algún tipo de **glitch** indeseado por poder **aparecer problemas de carreras en la entrada del último bloque combinacional debido a que los tiempos de propagación de los flancos de subida de todos los flip-flops no  son iguales.** Vamos a presentar pues otros modelos que nos mejoren este aspecto.
 
 
-## Nuestro ejemplo con 2 bloques always (Estilo recomendado)
+## ESTILO A. Nuestro ejemplo con 2 bloques always (Estilo recomendado)
 
 Otra forma de realizar nuestro diseño es usar 2 bloques always:
 
