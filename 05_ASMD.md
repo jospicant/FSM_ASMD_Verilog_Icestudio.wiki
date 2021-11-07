@@ -226,7 +226,12 @@ end
 
 [Modulo y Ejemplo Icestudio](./imagenes/05/Ejemplo_ASMD_01.zip)  
 
+## Video resultante
 
+* A continuación mostramos un pequeño gif donde al pulsar el botón de **start** el módulo transmite cada 4 segundos el 1,2,3 y \n 
+* En el Gif hemos pulsado una vez **start** y cuando terminó de realizar todo el ciclo se volvió a pulsar **start** iniciando otra vez el envío de los datos.
+
+![Gif](./videos/05/Ejemplo_ASMD_01.gif)
 
 
 
