@@ -224,8 +224,9 @@ end
 
 * Podemos descargar el módulo y el ejemplo completo en el siguiente enlace:
 
-[Modulo y Ejemplo Icestudio](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/tree/master/05_ASMD/Ejemplo_ASMD_01.zip)
-[Modulo y Ejemplo Icestudio](./imagenes/05/Ejemplo_ASMD_01.zip)
+[Modulo y Ejemplo Icestudio](./imagenes/05/Ejemplo_ASMD_01.zip)  
+
+
 
 
 
