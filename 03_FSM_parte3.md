@@ -10,10 +10,10 @@ En el ejemplo que realizamos en el apartado **01_FSM** nos basamos en un modelo 
 
 Puedes revisar los detalles en: [01_FSM](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/01_FSM)
 
-Este modelo, puede presentar algún inconveniente ya que puede aparecere algún tipo de **glitch** indeseado por poder **aparecer problemas de carreras en la entrada del último bloque combinacional debido a que los tiempos de propagación de los flancos de subida de todos los flip-flops no  son iguales.** Vamos a presentar pues otros modelos que nos mejoren este aspecto.
+Este modelo, puede presentar algún inconveniente ya que puede aparecer algún tipo de **glitch** indeseado por poder **aparecer problemas de carreras en la entrada del último bloque combinacional debido a que los tiempos de propagación de los flancos de subida de todos los flip-flops no  son iguales.** Vamos a presentar pues otros modelos que nos mejoren este aspecto.
 
 
-## ESTILO A. Nuestro ejemplo con 2 bloques always (Estilo recomendado)
+## ESTILO B. Nuestro ejemplo con 2 bloques always (Estilo recomendado)
 
 Otra forma de realizar nuestro diseño es usar 2 bloques always:
 
@@ -133,7 +133,7 @@ El módulo en icestudio se puede crear de forma fácil creando una caja de códi
 ![Ejemplo de uso](./imagenes/03/01_ejemplo.jpg)
 
 
-## ESTILO B. Nuestro ejemplo en un único always (Estilo no recomendado para grandes FSM)
+## ESTILO C. Nuestro ejemplo en un único always (Estilo no recomendado para grandes FSM)
 
 Se podría caer en la tentación de querer realizar todo el código usando un único always secuencial donde incluimos incluimos todo.
 
@@ -243,7 +243,7 @@ Y usamos dicho módulo para crear nuestra máquina fsm:
 ![Ejemplo usando módulo con 1 único always](./imagenes/03/02_ejemplo1always.jpg)
 
 
-## ESTILO C. Uso de tres bloques always con las salidas registradas (Estilo recomendado)
+## ESTILO D. Uso de tres bloques always con las salidas registradas (Estilo recomendado)
 
 Una buena opción a la hora de crear una máquina fsm, es emplear 3 bloques always implementando las salidas registradas.
 
