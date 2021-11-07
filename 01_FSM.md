@@ -204,7 +204,7 @@ Tras cargar el ejemplo a nuestra placa ( "Icestick") podemos ver como se va camb
 
 ![Video Máquina de Estado 0](./videos/01/00_moore.gif)
 
-## Diseñando por bloques.
+## ESTILO A. Diseñando por bloques.
 
 Hemos visto como introducir todo el fichero verilog en nuestro bloque de código Icestudio, ahora, vamos a mostrar, con el fin de verlo de forma más gráfica el mismo diseño siguiendo la estructura de la **Figura 1**.  
 
