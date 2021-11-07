@@ -233,6 +233,9 @@ end
 
 ![Gif](./videos/05/Ejemplo_ASMD_01.gif)
 
+* el **dato \n (cambio de línea)** no se muestra en el *Scriptcomunicator** pero si se ve que el número de bytes recibido aumenta.
+
+
 
 
 
