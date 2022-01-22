@@ -24,6 +24,9 @@
 * El **DATAPATH** estará formado por:
    - **Módulo de sincronismo**. Como el sistema digital es controlado al ritmo de un **reloj de sistema común** que gobierna a golpe de flancos de reloj el sistema digital y la señal que se recibe es una señal **asícrona** ( que llega en cualquier momento), esta se debe sincronizar con  la señal de reloj del sistema, este módulo sincronizador está basado en dos biestables D en cascada. 
   - **Detector de flanco negativos**. Dicho Módulo se encargará de crear un pulso positivo con la llegada de cada flanco negativo al sistema, este pulso será el que gobierne el ritmo de la máquina de estados.
+  - **Contador de Overflow (4ms)**. Dicho contador es el encargado de la sincronización entre trasmas PPM.
+  - **Varias puertas OR**. Encargadas de **resetear la máquina de estado** cuando el sistema recibe una señal de reset o el **reseteo del contador de overflow** con la llegada de cada pulso PPM y reseteo de la máquina de estados si el contador se desborda ( sincronismo entre tramas PPM ).
+
 
 
 
