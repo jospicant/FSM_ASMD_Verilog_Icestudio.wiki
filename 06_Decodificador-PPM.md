@@ -50,6 +50,9 @@
 
 ## MÁQUINA ASMD
 
-* Siguiendo lo visto hasta este punto vamos a crear la máquina 
+* Siguiendo lo visto hasta este punto vamos a crear el **Algoritmo ASMD** necesario para implementar la máquina de estados deseada para controlar el **DATAPATH** que compone nuestro sistema digital, para ello recordamos la composición de un bloque ASMD en la siguiente figura:
+
+![Bloque ASMD](./imagenes/06/04_a.png)
+
 
 
