@@ -73,7 +73,7 @@
 
 ## Codificación del ALGORITMO ASMD a VERILOG
 
-
+* Una vez realizado el **Algoritmo ASMD** vamos a traducirlo a verilog, para ello vamos a realizarlo usando un
 
 
 
