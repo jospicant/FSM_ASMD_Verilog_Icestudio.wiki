@@ -48,5 +48,8 @@
 ![Overflow 4ms](./imagenes/06/Overflow.png)
 ![Overflow 4ms](./imagenes/06/03_overflow.png)
 
+## MÁQUINA ASMD
+
+* Siguiendo lo visto hasta este punto vamos a crear la máquina 
 
 
