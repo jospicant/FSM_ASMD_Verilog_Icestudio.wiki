@@ -27,7 +27,9 @@
   - **Contador de Overflow (4ms)**. Dicho contador es el encargado de la sincronización entre trasmas PPM.
   - **Varias puertas OR**. Encargadas de **resetear la máquina de estado** cuando el sistema recibe una señal de reset o el **reseteo del contador de overflow** con la llegada de cada pulso PPM y reseteo de la máquina de estados si el contador se desborda ( sincronismo entre tramas PPM ).
 
+* La **Máquina de ESTADOS** encargada de **controlar el DATAPATH** se puede ver como una caja negra en la siguiente figura que contendrá la **máquina ASMD** propiamente dicha.
 
+![Máquina de ESTADOS](./imagenes/06/02_CajaNegra.png)
 
 
 
