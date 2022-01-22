@@ -74,7 +74,7 @@
 ## Codificación del ALGORITMO ASMD a VERILOG
 
 * Una vez realizado el **Algoritmo ASMD** vamos a traducirlo a verilog, para ello vamos a realizarlo usando  el **ESTILO B" explicado en este repositorio.
-()https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/03_FSM_parte3#estilo-b-nuestro-ejemplo-con-2-bloques-always-estilo-recomendado
+[ESTILO B](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/03_FSM_parte3#estilo-b-nuestro-ejemplo-con-2-bloques-always-estilo-recomendado)
 
 
 
