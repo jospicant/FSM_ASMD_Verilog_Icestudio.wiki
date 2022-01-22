@@ -31,6 +31,12 @@
 
 ![Máquina de ESTADOS](./imagenes/06/02_CajaNegra.png)
 
+## DATAPATH
+
+* El **SINCRONIZADOR** será el mostrado en la siguiente figura:
+
+![CajaNegra_Sinc](./imagenes/06/Sinc.png)
+![Sincronizador](./imagenes/06/Sincronizador.png)
 
 
 
