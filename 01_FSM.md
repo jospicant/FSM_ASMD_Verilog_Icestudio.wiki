@@ -72,7 +72,7 @@ Esta tabla se leería de izquierda a derecha y de arriba hacia abajo de la sigui
 
 * .... (leemos de igual forma hasta llegar a la última línea de la tabla)
 
-* Si estamos en el estado E3 y las entradas A B están a 0 1  el siguiente estado al que pasaríamos sería el estado E0 y el valor de las salidas Led1 Led2 sería 0 0.
+* Si estamos en el estado E3 y las entradas A B están a 0 1  el siguiente estado al que pasaríamos sería el estado E0 y el valor de las salidas Led1 Led2 sería 1 1.
 
 ### ESTILO A. Estructura de una máquina de estados.
 
