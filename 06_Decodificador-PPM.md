@@ -82,6 +82,13 @@
 
 ![ASMD](./imagenes/06/05.png)
 
+* Por **InPPM_neg** recibimos los pulsos PPM en modo invertido ( la tramsmisión en modo invertido es más eficaz)
+* Por el pin **reset** podemos volver al estado inicial 
+* **clk** reloj del sistema
+* Por los pines de salida **CH1, CH2, CH3, CH4, CH5, CH6, CH7 y CH8** obtenemos la señal decodificada de cada canal que será un pulso de amplitud equivalente al tiempo entre dos pulsos PPM. valor entre 0.2-0.3 ms a unos 2.2-2.3 ms que puede atacar a un servo.  
+* (Estos valores dependen del servo)
+
+
 ~~~
 parameter [3:0] S0=0, S1=1, S2=2, S3=3, S4=4, S5=5, S6=6, S7=7, S8=8;              //Poner nombres a los estados
 
@@ -152,12 +159,6 @@ begin
 end
 ~~~
 
-## Máquina de estados para decodificar 8 canales PPM con la entrada PPM invertida.
-* Por **InPPM_neg** recibimos los pulsos PPM en modo invertido ( la tramsmisión en modo invertido es más eficaz)
-* Por el pin **reset** podemos volver al estado inicial 
-* **clk** reloj del sistema
-* Por los pines de salida **CH1, CH2, CH3, CH4, CH5, CH6, CH7 y CH8** obtenemos la señal decodificada de cada canal que será un pulso de amplitud equivalente al tiempo entre dos pulsos PPM. valor entre 0.2-0.3 ms a unos 2.2-2.3 ms que puede atacar a un servo.  
-* (Estos valores dependen del servo)
 
 
 
