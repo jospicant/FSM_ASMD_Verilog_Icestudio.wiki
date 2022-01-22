@@ -33,10 +33,16 @@
 
 ## DATAPATH
 
-* El **SINCRONIZADOR** será el mostrado en la siguiente figura:
+* El **SINCRONIZADOR** será el mostrado en las siguientes figuras:
 
 ![CajaNegra_Sinc](./imagenes/06/Sinc.png)
 ![Sincronizador](./imagenes/06/Sincronizador.png)
+
+* El **DETECTOR DE FLANCO NEGATIVO** sería:
+
+![Detector_FlancoNeg](./imagenes/06/FlancoBajada.png)
+![Detector_FlancoNeg](./imagenes/06/FlancoDown.png)
+
 
 
 
