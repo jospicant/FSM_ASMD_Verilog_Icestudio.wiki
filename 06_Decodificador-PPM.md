@@ -71,6 +71,7 @@
   * Por la señal de **reset** se lleva la máquina de estado al estado inicial y si recordamos lo dicho antes, hay un componente del **DATAPATH ( contador de overflow)** que se encargará de llevar la máquina de estado inicial si hay un desbordamiento pudiendo sincronizar las señales de los canales con el sistema digital en caso de pérdida de señal momentánea.
 
 
+## Codificación del ALGORITMO ASMD a VERILOG
 
 
 
