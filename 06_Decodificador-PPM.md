@@ -48,5 +48,15 @@
 ![Overflow 4ms](./imagenes/06/Overflow.png)
 ![Overflow 4ms](./imagenes/06/03_overflow.png)
 
+## MÁQUINA ASMD
+
+* Siguiendo lo visto hasta este punto vamos a crear el **Algoritmo ASMD** necesario para implementar la máquina de estados deseada para controlar el **DATAPATH** que compone nuestro sistema digital, para ello recordamos la composición de un bloque ASMD en la siguiente figura:
+
+![Bloque ASMD](./imagenes/06/04_a.png)
+
+* Para realizar nuestro **ALGORITMO ASMD** nos basamos en el tren de pulsos PPM que recibe el sistema, podemos ver el algoritmo creado en la siguente figura:
+
+![ASMD](./imagenes/06/04_ASMD.jpg)
+
 
 
