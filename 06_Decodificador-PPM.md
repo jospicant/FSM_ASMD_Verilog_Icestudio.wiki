@@ -163,8 +163,7 @@ end
 
 * Se ha realizado un **Decodificador PPM** siguiendo la metodología mostrada en este repositorio para crear **sistemas digitales** usando la creación de **algoritmos ASMD** para intentar clarificar un poco más la teoría con un caso práctico **implementado y probado en la FPGA Alhambra II**.
 
-* Podemos encontrar el código en el repositorio 
-
+* Podemos encontrar el código en el repositorio [Código fuente Decoficador](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/tree/master/06_Decodificador%20PPM)
 
 
 
