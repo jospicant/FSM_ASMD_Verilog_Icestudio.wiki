@@ -64,7 +64,7 @@
 
   * Vamos a crear un bloque que cumplirá el **Algoritmo ASMD** que desarrollaremos, este bloque tiene **3 entradas** ( reloj del sistema, **In_PPM_neg** por donde se reciben los pulsos de PPM, **reset** resetear la máquina y llevarla al estado inicial S0) y **8 salidas** por donde se crean los pulsos decodificados de cada canal ( estos atacarían a 8 servos distintos ).
 
- * El Algoritmo está formado por **9 bloques ASDM** que corresponderá con **cada uno de los estados por los que se compone el sistema** y donde hay que tener en cuenta que **el contenido de cada bloque ( cambios de señales/decisiones, etc) se realiza al completo en cada ciclo de reloj del sistema** ( 12MHz en nuestra Alhambra II ) .
+  * El Algoritmo está formado por **9 bloques ASDM** que corresponderá con **cada uno de los estados por los que se compone el sistema** y donde hay que tener en cuenta que **el contenido de cada bloque ( cambios de señales/decisiones, etc) se realiza al completo en cada ciclo de reloj del sistema** ( 12MHz en nuestra Alhambra II ) .
 
 
 
