@@ -15,6 +15,11 @@
 
 * Como la **distancia entre pulsos** será un valor bajo ( entre **[0.8-2.5 ms]** en sistemas de radio control normales ), utilizaremos ese tiempo máximo para saber si estamos en la pausa de la trama o no, digamos que lo utilizaremos para **sincronizar la señal** y **saber donde nos encontramos** ya que la señal se podría perder momentáneamente, o algún pulso se podría perder y se estaría decodificando el canal incorrecto ( corrimiento de los canales) por lo cual se hará uso de un **contador de overflow/sincronismo** para detectar cuando hay una pausa mayor de 4 ms y así poder llevar la máquina de estados a su punto de partida inicial y saber que el próximo pulso entrante será el inicio del canal 1. Los **pulsos PPM recibidos** se usarán a su vez para **resetear el contador de overflow/sincronismo** de forma que entre los pulsos PPM recibidos nunca se desbordará el contador ya que nunca pasarán más de 4 ms y solo cuando aparezca la pausa entre tramas se reseteará llevando la máquina al estado inicial.
 
+* En la siguiente figura mostramos un **esquema del sistema digital** a crear.
+
+![Decodificador PPM 8 Canales](./imagenes/06/02.jpg)
+
+
 
 
 
