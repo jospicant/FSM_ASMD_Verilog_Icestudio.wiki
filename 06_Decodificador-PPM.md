@@ -76,6 +76,8 @@
 * Una vez realizado el **Algoritmo ASMD** vamos a **traducirlo a verilog**, para ello vamos a realizarlo usando  el **ESTILO B" explicado en este repositorio.
 [ESTILO B](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/03_FSM_parte3#estilo-b-nuestro-ejemplo-con-2-bloques-always-estilo-recomendado)
 
+* Mostramos el código en la siguiente caja de código.
+
 * El bloque resultante sería:
 
 ![ASMD](./imagenes/06/05.png)
@@ -149,6 +151,13 @@ begin
    endcase
 end
 ~~~
+
+## Máquina de estados para decodificar 8 canales PPM con la entrada PPM invertida.
+* Por **InPPM_neg** recibimos los pulsos PPM en modo invertido ( la tramsmisión en modo invertido es más eficaz)
+* Por el pin **reset** podemos volver al estado inicial 
+* **clk** reloj del sistema
+* Por los pines de salida **CH1, CH2, CH3, CH4, CH5, CH6, CH7 y CH8** obtenemos la señal decodificada de cada canal que será un pulso de amplitud equivalente al tiempo entre dos pulsos PPM. valor entre 0.2-0.3 ms a unos 2.2-2.3 ms que puede atacar a un servo.  
+* (Estos valores dependen del servo)
 
 
 
