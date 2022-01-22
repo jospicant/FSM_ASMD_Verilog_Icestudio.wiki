@@ -167,7 +167,7 @@ end
 
 * Aquí un pequeño vídeo de una prueba donde se inyectaban 8 canales PPM distintos de forma repetitiva ( solo uso 5 Servos porque no tenía más pero se probaron en las 8 posiciones de salida ).
 
-[Vídeo](./videos/06/Decoder.gif)
+![Vídeo](./videos/06/Decoder.gif)
 
 
 
