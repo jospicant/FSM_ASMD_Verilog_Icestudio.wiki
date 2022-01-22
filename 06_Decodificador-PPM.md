@@ -19,6 +19,13 @@
 
 ![Decodificador PPM 8 Canales](./imagenes/06/01_bloques.png)
 
+* En la figura podemos distinguir el **Datapath** que estará formado por todos los **recursos que nuestro sistema digital necesita** y que serán controlados por nuestra **máquina de estados** que se realizará a partir de un **diagrama de estados ASMD** usando así los conceptos vistos hasta aquí.
+
+* El **DATAPATH** estará formado por:
+   - **Módulo de sincronismo**. Como el sistema digital es controlado al ritmo de un **reloj de sistema común** que gobierna a golpe de flancos de reloj el sistema digital y la señal que se recibe es una señal **asícrona** ( que llega en cualquier momento), esta se debe sincronizar con  la señal de reloj del sistema, este módulo sincronizador está basado en dos biestables D en cascada. 
+  - **Detector de flanco negativos**. Dicho Módulo se encargará de crear un pulso positivo con la llegada de cada flanco negativo al sistema, este pulso será el que gobierne el ritmo de la máquina de estados.
+
+
 
 
 
