@@ -47,7 +47,7 @@ Podemos representar el comportamiento en la siguiente tabla de transiciones:
 |	            |                  |                  |                      |
 | E1            |            0  0  | E1               |   0  1               |
 | E1            |            1  0  | E0               |   0  0               |
-| E1            |            0  1  | E2               |   0  1               |
+| E1            |            0  1  | E2               |   1  0               |
 |               |                  |                  |                      |
 | E2            |            0  0  | E2               |   1  0               |
 | E2            |            1  0  | E3               |   1  1               |
