@@ -80,7 +80,75 @@
 
 ![ASMD](./imagenes/06/05.png)
 
+~~~
+parameter [3:0] S0=0, S1=1, S2=2, S3=3, S4=4, S5=5, S6=6, S7=7, S8=8;              //Poner nombres a los estados
 
+reg Ch1=0, Ch2=0, Ch3=0, Ch4=0, Ch5=0, Ch6=0, Ch7=0, Ch8=0;                        //Inicializo canales
+
+reg [3:0]  estadoActual=0, estadoNext=0;                                           //Inicializo estados
+
+// bloque secuencial. Capturar estado Actual
+
+always @(posedge clk )
+if(reset) estadoActual <= S0; 
+else estadoActual <= estadoNext;
+
+
+
+// Bloque combinacional. Calculamos estado siguiente y valor de las
+// salidas en función de las entradas y del estado actual.
+
+always @(reset or InPPM_neg or estadoActual)  //  estado siguiente = función ( entradas y estado actual)
+begin
+
+  //valores por defecto. justo antes del case pongo valores por defecto y en el case solo cambiamos
+  //la salida que se ve afectada y las demás tomarán los valores por defecto
+
+  Ch1   = 0;   Ch2   = 0;   Ch3   = 0;   Ch4   = 0; 
+  Ch5   = 0;   Ch6   = 0;   Ch7   = 0;   Ch8   = 0;
+  estadoNext   = 'bx; 
+  
+  case(estadoActual)  //Evaluación del estado actual
+     S0:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S1;   Ch1 = 1'b1;   end 
+        else                      estadoNext = S0;  
+        end
+     S1:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S2;   Ch2 = 1'b1;   end 
+        else              begin   estadoNext = S1;   Ch1 = 1'b1;   end
+        end
+     S2:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S3;   Ch3 = 1'b1;   end 
+        else              begin   estadoNext = S2;   Ch2 = 1'b1;   end
+        end
+     S3:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S4;   Ch4 = 1'b1;   end 
+        else              begin   estadoNext = S3;   Ch3 = 1'b1;   end
+        end
+     S4:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S5;   Ch5 = 1'b1;   end 
+        else              begin   estadoNext = S4;   Ch4 = 1'b1;   end
+        end
+     S5:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S6;   Ch6 = 1'b1;   end 
+        else              begin   estadoNext = S5;   Ch5 = 1'b1;   end
+        end
+     S6:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S7;   Ch7 = 1'b1;   end 
+        else              begin   estadoNext = S6;   Ch6 = 1'b1;   end
+        end
+     S7:begin                                   
+        if( InPPM_neg  )  begin   estadoNext = S8;   Ch8 = 1'b1;   end 
+        else              begin   estadoNext = S7;   Ch7 = 1'b1;   end
+        end
+     S8:begin                                   
+        if( InPPM_neg  )          estadoNext = S0;
+        else              begin   estadoNext = S8;   Ch8 = 1'b1;  end
+        end
+     default:                     estadoNext = S0;
+   endcase
+end
+~~~
 
 
 
