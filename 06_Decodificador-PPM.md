@@ -54,6 +54,9 @@
 
 ![Bloque ASMD](./imagenes/06/04_a.png)
 
+* Para realizar nuestro **ALGORITMO ASMD** nos basamos en el tren de pulsos PPM que recibe el sistema, podemos ver el algoritmo creado en la siguente figura:
+
+![ASMD](./imagenes/06/04_Señales_y_ASMD.png)
 
 
 
