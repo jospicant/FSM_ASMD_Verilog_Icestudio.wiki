@@ -43,7 +43,10 @@
 ![Detector_FlancoNeg](./imagenes/06/FlancoBajada.png)
 ![Detector_FlancoNeg](./imagenes/06/FlancoDown.png)
 
+* El **CONTADOR DE OVERFLOW DE 4ms ** sería:
 
+![Overflow 4ms](./imagenes/06/Overflow.png)
+![Overflow 4ms](./imagenes/06/03_overflow.png)
 
 
 
