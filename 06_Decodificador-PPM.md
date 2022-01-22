@@ -17,7 +17,7 @@
 
 * En la siguiente figura mostramos un **esquema del sistema digital** a crear.
 
-![Decodificador PPM 8 Canales](./imagenes/06/02.jpg)
+![Decodificador PPM 8 Canales](./imagenes/06/01_bloques.png)
 
 
 
